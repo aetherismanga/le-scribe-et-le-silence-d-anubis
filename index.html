@@ -20,7 +20,7 @@
 <style>
 :root {
   --bg:#d9d1c0; --paper:#fffdf8; --ink:#1f1a14; --muted:#6f675d; --accent:#8c6a2f;
-  --panel:#f5f0e6; --border:#d3c8b6; --reader-size:19px; --reader-line:1.72;
+  --panel:#f5f0e6; --border:#d3c8b6; --reader-size:16px; --reader-line:1.40;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
@@ -573,7 +573,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   <main class="stage">
     <div class="resume-banner" id="resumeBanner">
       <span id="resumeText">Reprendre votre lecture ?</span>
-      <button type="button" id="resumeBtn">Reprendre</button>
+      <button type="button" id="resumeBtn">Reprendre la lecture</button>
     </div>
     <div class="book-shell">
       <article class="page" id="page" tabindex="0" aria-live="polite"></article>
@@ -646,12 +646,12 @@ body.immersive-fallback #fsPrevEdge{display:flex}
       </div>
     </div>
     <div class="setting">
-      <label for="fontSize">Taille du texte : <span id="fontSizeValue">19</span> px</label>
-      <div class="range-row"><span>A</span><input id="fontSize" type="range" min="16" max="27" step="1" value="19"><span style="font-size:1.35em">A</span></div>
+      <label for="fontSize">Taille du texte : <span id="fontSizeValue">16</span> px</label>
+      <div class="range-row"><span>A</span><input id="fontSize" type="range" min="16" max="27" step="1" value="16"><span style="font-size:1.35em">A</span></div>
     </div>
     <div class="setting">
-      <label for="lineHeight">Interligne : <span id="lineHeightValue">1.72</span></label>
-      <input id="lineHeight" type="range" min="1.4" max="2.05" step="0.05" value="1.72">
+      <label for="lineHeight">Interligne : <span id="lineHeightValue">1.40</span></label>
+      <input id="lineHeight" type="range" min="1.4" max="2.05" step="0.05" value="1.40">
     </div>
     <div class="setting"><label>Musique d’ambiance</label><button type="button" id="musicToggle" style="width:100%;margin:8px 0">▶ Activer la musique</button><label for="musicVolume">Volume : <span id="musicVolumeValue">30</span> %</label><input id="musicVolume" type="range" min="0" max="100" step="1" value="30"><p class="audio-note" style="margin:7px 0 0">La musique tourne en boucle et baisse automatiquement pendant la narration.</p></div><div class="setting compact-reset">
       <button type="button" id="resetReading" style="border:1px solid var(--border);background:var(--panel);color:var(--ink)">↶ Couverture</button>
@@ -696,8 +696,12 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   let immersiveFallback=false,resizeTimer=null,reflowTimer=null;
   let savedAnchor=localStorage.getItem(STORAGE.anchor)||'';
   const savedTheme=localStorage.getItem(STORAGE.theme)||'ivory';
-  const savedSize=Number(localStorage.getItem(STORAGE.size))||19;
-  const savedLine=Number(localStorage.getItem(STORAGE.line))||1.72;
+  const preferenceVersionKey=STORAGE.size+'-preset-v2';
+  const storedSize=localStorage.getItem(STORAGE.size),storedLine=localStorage.getItem(STORAGE.line);
+  // 1.72 was written by startup, but isn't a selectable slider step.
+  const legacyPreset=!localStorage.getItem(preferenceVersionKey)&&savedTheme==='ivory'&&storedSize==='19'&&storedLine==='1.72';
+  const savedSize=legacyPreset?16:(Number(storedSize)||16);
+  const savedLine=legacyPreset?1.40:(Number(storedLine)||1.40);
   const completedSections=new Set((()=>{try{return JSON.parse(localStorage.getItem(STORAGE.completed)||'[]').map(Number).filter(Number.isInteger);}catch(_){return [];}})());
   let speechVoices=[],narration={active:false,paused:false,section:0,paragraph:0},speechGeneration=0;
   let selectedVoiceURI=localStorage.getItem(STORAGE.voice)||'';
@@ -750,20 +754,23 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     theme=theme==='white'?'white':'ivory'; document.body.classList.toggle('theme-white',theme==='white');document.body.classList.toggle('theme-ivory',theme==='ivory');
     localStorage.setItem(STORAGE.theme,theme);document.querySelectorAll('[data-theme]').forEach(b=>b.classList.toggle('selected',b.dataset.theme===theme));
   }
-  function setSize(v,doReflow=true){v=Math.max(16,Math.min(27,Number(v)||19));document.documentElement.style.setProperty('--reader-size',v+'px');$('fontSize').value=v;$('fontSizeValue').textContent=v;localStorage.setItem(STORAGE.size,String(v));if(doReflow)scheduleReflow();}
-  function setLine(v,doReflow=true){v=Math.max(1.4,Math.min(2.05,Number(v)||1.72));document.documentElement.style.setProperty('--reader-line',String(v));$('lineHeight').value=v;$('lineHeightValue').textContent=v.toFixed(2);localStorage.setItem(STORAGE.line,String(v));if(doReflow)scheduleReflow();}
+  function setSize(v,doReflow=true){v=Math.max(16,Math.min(27,Number(v)||16));document.documentElement.style.setProperty('--reader-size',v+'px');$('fontSize').value=v;$('fontSizeValue').textContent=v;localStorage.setItem(STORAGE.size,String(v));if(doReflow)scheduleReflow();}
+  function setLine(v,doReflow=true){v=Math.max(1.4,Math.min(2.05,Number(v)||1.40));document.documentElement.style.setProperty('--reader-line',String(v));$('lineHeight').value=v;$('lineHeightValue').textContent=v.toFixed(2);localStorage.setItem(STORAGE.line,String(v));if(doReflow)scheduleReflow();}
 
   function flow(){return $('flowViewport');}
   function flowContent(){return $('flowContent');}
   function columnWidth(){const f=flow();return f?Math.max(1,f.clientWidth):1;}
   function textPageIndex(){return Math.max(0,current-1);}
   function captureVisibleAnchor(){
-    if(current<1||current>textPages||!flow()) return '';
-    const f=flow(),r=f.getBoundingClientRect();
-    const x=Math.min(r.right-6,r.left+14),y=Math.min(r.bottom-6,r.top+14);
-    let el=document.elementFromPoint(x,y);
-    el=el&&el.closest?el.closest('[data-anchor]'):null;
-    if(el) return el.dataset.anchor||'';
+    if(current<1||current>textPages||!flow())return '';
+    const r=flow().getBoundingClientRect();
+    for(const dy of [12,26,42,66,100,150,225]){
+      if(dy>=r.height)break;
+      for(const ratio of [.16,.38,.58,.78]){
+        const el=document.elementFromPoint(r.left+r.width*ratio,r.top+dy)?.closest('[data-anchor]');
+        if(el)return el.dataset.anchor||'';
+      }
+    }
     const sec=currentSection();return sec>=0?sec+'-0':'';
   }
   function pageForAnchor(anchor){
@@ -779,7 +786,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     for(let i=0;i<chapterPageIndices.length;i++){if(current>=chapterPageIndices[i])sec=i;else break;}
     return sec;
   }
-  function recalcLayout(anchorToRestore=''){
+  function recalcLayout(anchorToRestore='',saveTurn=false){
     syncViewportMetrics();
     const f=flow(),c=flowContent(); if(!f||!c)return;
     const w=columnWidth(); c.style.columnWidth=w+'px';
@@ -801,9 +808,9 @@ body.immersive-fallback #fsPrevEdge{display:flex}
         let sec=0;for(let i=0;i<chapterPageIndices.length;i++){if(p>=chapterPageIndices[i])sec=i;else break;}pageSections[p]=sec;
       }
       layoutReady=true;
-      if(anchorToRestore) current=Math.min(textPages,pageForAnchor(anchorToRestore));
+      if(anchorToRestore&&current>0) current=Math.min(textPages,pageForAnchor(anchorToRestore));
       else current=Math.max(0,Math.min(current,totalPages-1));
-      buildChapters();render('next',false,false);updateResumeBanner();
+      buildChapters();render('next',saveTurn,false);
     });
   }
   function scheduleReflow(){
@@ -821,7 +828,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     else if(current===textPages+1){pageEl.className='page cover-page end-color-page '+turnClass;pageEl.innerHTML='<img src="'+BACK+'" alt="Coucher de soleil sur le Nil" decoding="async">';}
     else if(current===totalPages-1){pageEl.className='page end-page '+turnClass;pageEl.innerHTML=buildEndPage();bindEndPage();}
     else{
-      if(!flow()){pageEl.className='page text-flow-page';pageEl.innerHTML=buildFlow();requestAnimationFrame(()=>recalcLayout(savedAnchor));return;}
+      if(!flow()){pageEl.className='page text-flow-page';pageEl.innerHTML=buildFlow();requestAnimationFrame(()=>recalcLayout('',save));return;}
       pageEl.className='page text-flow-page '+turnClass;
       const f=flow();f.scrollLeft=(current-1)*columnWidth();
     }
@@ -831,6 +838,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     const sec=currentSection();chapterLabel.textContent=sec>=0?RAW.sections[sec].label+' — '+RAW.sections[sec].title:(current===0?'Couverture':(current===textPages+1?'Illustration de fin':'Mot du Grognard'));
     highlightChapter();
     if(save&&sec>=0){const a=captureVisibleAnchor();if(a){savedAnchor=a;localStorage.setItem(STORAGE.anchor,a);}}
+    updateResumeBanner();
   }
   function sectionEndPage(sec){return sec<0?0:(sec>=RAW.sections.length-1?textPages:Math.max(chapterPageIndices[sec],(chapterPageIndices[sec+1]||textPages+1)-1));}
   function saveCompleted(){localStorage.setItem(STORAGE.completed,JSON.stringify([...completedSections].sort((a,b)=>a-b)));}
@@ -979,7 +987,19 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     if(window.parent===window||event.source!==window.parent||event.origin!=='https://trouver-mon-film.vercel.app')return;
     if(event.data?.type==='tmf-book-fullscreen-state'&&event.data.active===false&&fullscreenActive())void leaveFullscreen();
   });
-  function updateResumeBanner(){const b=$('resumeBanner');if(!savedAnchor){b.classList.remove('show');return;}const p=pageForAnchor(savedAnchor);if(p>0&&p<=textPages){$('resumeText').textContent='Reprendre à la page '+(p+1)+' sur '+totalPages+' ?';b.classList.add('show');}else b.classList.remove('show');}
+  function updateResumeBanner(){
+    const available=current===0&&Boolean(savedAnchor);
+    const banner=$('resumeBanner');
+    banner.hidden=!available;banner.classList.toggle('show',available);
+    if(available)$('resumeText').textContent='Ta dernière position est enregistrée.';
+  }
+  function resumeReading(){
+    if(!savedAnchor||current!==0)return;
+    const anchor=savedAnchor;
+    current=1;
+    if(!flow()){pageEl.className='page text-flow-page';pageEl.innerHTML=buildFlow();}
+    recalcLayout(anchor);
+  }
 
   prevBtn.addEventListener('click',prev);nextBtn.addEventListener('click',next);
   pageCounter.addEventListener('click',()=>{if(!layoutReady)return;const max=totalPages;const v=Math.max(1,Math.min(max,current+1));const modal=$('pageJumpModal'),range=$('pageJumpRange'),input=$('pageJumpInput');range.max=input.max=String(max);range.value=input.value=String(v);$('pageJumpTotal').textContent='/ '+max;modal.classList.add('open');modal.setAttribute('aria-hidden','false');});
@@ -1000,7 +1020,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>{setTheme(b.dataset.theme);showToast('Fond de lecture enregistré');}));
   $('fontSize').addEventListener('input',e=>setSize(e.target.value,true));$('lineHeight').addEventListener('input',e=>setLine(e.target.value,true));$('lexSearch').addEventListener('input',e=>renderLexicon(e.target.value));
   $('resetReading').addEventListener('click',()=>{goTo(0,'prev');closeDrawers();showToast('Retour à la couverture');});
-  $('resumeBtn').addEventListener('click',()=>{if(savedAnchor){current=pageForAnchor(savedAnchor);render('next');$('resumeBanner').classList.remove('show');}});
+  $('resumeBtn').addEventListener('click',resumeReading);
   $('app').addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea,button'))return;if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();next();}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();prev();}});
   // Même navigation tactile et souris : moitié gauche / moitié droite.
   let pageGesture=null,suppressPageClickUntil=0;
@@ -1040,7 +1060,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   if(window.visualViewport){window.visualViewport.addEventListener('resize',handleViewportChange,{passive:true});}
 
   if(completedSections.size===0&&savedAnchor){const parts=savedAnchor.split('-').map(Number),savedSec=parts[0];if(Number.isInteger(savedSec)&&savedSec>0){for(let i=0;i<savedSec;i++)completedSections.add(i);saveCompleted();}}
-  syncViewportMetrics();setTheme(savedTheme);setSize(savedSize,false);setLine(savedLine,false);renderLexicon();updateFullscreenButton();
+  syncViewportMetrics();setTheme(savedTheme);setSize(savedSize,false);setLine(savedLine,false);localStorage.setItem(preferenceVersionKey,'1');renderLexicon();updateFullscreenButton();
   buildChapters();
   pageCounter.textContent='Couverture';
   chapterLabel.textContent='Couverture';
