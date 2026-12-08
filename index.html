@@ -693,7 +693,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   const pageEl=$('page'), prevBtn=$('prevBtn'), nextBtn=$('nextBtn');
   const pageCounter=$('pageCounter'), progressBar=$('progressBar'), chapterLabel=$('chapterLabel'), percentLabel=$('percentLabel'), toast=$('toast');
   let current=0,textPages=1,totalPages=3,chapterPageIndices=[],pageSections=[],layoutReady=false;
-  let touchStartX=null,touchStartY=null,immersiveFallback=false,resizeTimer=null,reflowTimer=null;
+  let immersiveFallback=false,resizeTimer=null,reflowTimer=null;
   let savedAnchor=localStorage.getItem(STORAGE.anchor)||'';
   const savedTheme=localStorage.getItem(STORAGE.theme)||'ivory';
   const savedSize=Number(localStorage.getItem(STORAGE.size))||19;
@@ -958,16 +958,27 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   function nativeFullscreenElement(){return document.fullscreenElement||document.webkitFullscreenElement||null;}
   function fullscreenActive(){return !!nativeFullscreenElement()||immersiveFallback;}
   function updateFullscreenButton(){const active=fullscreenActive(),btn=$('fullscreenBtn');updateMusicUI();btn.innerHTML=active?'✕ <span class="fs-label">Quitter</span>':'<img src="https://le-scribe-ombre-pharaon.vercel.app/images/ui-plein-ecran.png" alt="Plein écran">';btn.setAttribute('aria-label',active?'Quitter le plein écran':'Plein écran');btn.title=active?'Quitter le plein écran':'Plein écran';}
-  async function enterNativeFullscreen(){const t=document.documentElement;if(t.requestFullscreen){try{await t.requestFullscreen({navigationUI:'hide'});}catch(_){await t.requestFullscreen();}return true;}if(t.webkitRequestFullscreen){t.webkitRequestFullscreen();return true;}return false;}
+  function notifyTmfFullscreen(){
+    if(window.parent!==window)window.parent.postMessage({type:'tmf-book-fullscreen',active:fullscreenActive()},'https://trouver-mon-film.vercel.app');
+  }
+  async function enterNativeFullscreen(){
+    const target=document.documentElement;
+    if(target.requestFullscreen){await target.requestFullscreen({navigationUI:'hide'});return;}
+    if(target.webkitRequestFullscreen)target.webkitRequestFullscreen();
+  }
   async function exitNativeFullscreen(){if(document.exitFullscreen){await document.exitFullscreen();return true;}if(document.webkitExitFullscreen){document.webkitExitFullscreen();return true;}return false;}
   let fullscreenReflowTimer=null,fullscreenAnchor='';
   function settleFullscreenLayout(anchor){
     clearTimeout(fullscreenReflowTimer);
     fullscreenReflowTimer=setTimeout(()=>{recalcLayout(anchor||fullscreenAnchor||savedAnchor);fullscreenAnchor='';},420);
   }
-  async function leaveFullscreen(){fullscreenAnchor=captureVisibleAnchor()||savedAnchor;if(nativeFullscreenElement()){try{await exitNativeFullscreen();}catch(_){}}immersiveFallback=false;document.body.classList.remove('immersive-fallback');updateFullscreenButton();settleFullscreenLayout(fullscreenAnchor);}
-  async function toggleFullscreen(){fullscreenAnchor=captureVisibleAnchor()||savedAnchor;closeDrawers();if(fullscreenActive()){await leaveFullscreen();return;}immersiveFallback=true;document.body.classList.add('immersive-fallback');updateFullscreenButton();settleFullscreenLayout(fullscreenAnchor);}
-  function onFullscreenChange(){if(nativeFullscreenElement()){immersiveFallback=false;document.body.classList.remove('immersive-fallback');}updateFullscreenButton();settleFullscreenLayout(fullscreenAnchor||savedAnchor);}
+  async function leaveFullscreen(){fullscreenAnchor=captureVisibleAnchor()||savedAnchor;if(nativeFullscreenElement()){try{await exitNativeFullscreen();}catch(_){}}immersiveFallback=false;document.body.classList.remove('immersive-fallback');updateFullscreenButton();settleFullscreenLayout(fullscreenAnchor);notifyTmfFullscreen();}
+  async function toggleFullscreen(){fullscreenAnchor=captureVisibleAnchor()||savedAnchor;closeDrawers();if(fullscreenActive()){await leaveFullscreen();return;}immersiveFallback=true;document.body.classList.add('immersive-fallback');updateFullscreenButton();settleFullscreenLayout(fullscreenAnchor);notifyTmfFullscreen();try{await enterNativeFullscreen();}catch(_){/* L’immersion visuelle reste en place. */}}
+  function onFullscreenChange(){if(nativeFullscreenElement()){immersiveFallback=false;document.body.classList.remove('immersive-fallback');}updateFullscreenButton();settleFullscreenLayout(fullscreenAnchor||savedAnchor);notifyTmfFullscreen();}
+  window.addEventListener('message',event=>{
+    if(window.parent===window||event.source!==window.parent||event.origin!=='https://trouver-mon-film.vercel.app')return;
+    if(event.data?.type==='tmf-book-fullscreen-state'&&event.data.active===false&&fullscreenActive())void leaveFullscreen();
+  });
   function updateResumeBanner(){const b=$('resumeBanner');if(!savedAnchor){b.classList.remove('show');return;}const p=pageForAnchor(savedAnchor);if(p>0&&p<=textPages){$('resumeText').textContent='Reprendre à la page '+(p+1)+' sur '+totalPages+' ?';b.classList.add('show');}else b.classList.remove('show');}
 
   prevBtn.addEventListener('click',prev);nextBtn.addEventListener('click',next);
@@ -991,18 +1002,35 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   $('resetReading').addEventListener('click',()=>{goTo(0,'prev');closeDrawers();showToast('Retour à la couverture');});
   $('resumeBtn').addEventListener('click',()=>{if(savedAnchor){current=pageForAnchor(savedAnchor);render('next');$('resumeBanner').classList.remove('show');}});
   $('app').addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea,button'))return;if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();next();}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();prev();}});
-  // Navigation souris PC : clic à gauche = page précédente, clic à droite = page suivante.
+  // Même navigation tactile et souris : moitié gauche / moitié droite.
+  let pageGesture=null,suppressPageClickUntil=0;
+  function pageIsZoomed(){return (window.visualViewport?.scale||1)>1.01;}
+  function isPageControl(node){return node instanceof Element&&!!node.closest('button,input,select,textarea,a,label,summary,[role="button"],[contenteditable]');}
+  function hasSelection(){return !!window.getSelection()?.toString().trim();}
   pageEl.addEventListener('click',e=>{
-    if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches)return;
-    if(e.button!==0||e.target.closest('button,input,select,textarea,a'))return;
-    const sel=window.getSelection&&window.getSelection();
-    if(sel&&String(sel).trim())return;
-    const r=pageEl.getBoundingClientRect();
-    const x=e.clientX-r.left;
-    if(x<r.width/2)prev(); else next();
+    if(e.button!==0||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||isPageControl(e.target)||hasSelection()||pageIsZoomed()||Date.now()<suppressPageClickUntil)return;
+    const rect=pageEl.getBoundingClientRect();
+    if(e.clientX<rect.left+rect.width/2)prev();else next();
   });
-  pageEl.addEventListener('touchstart',e=>{if(e.touches.length!==1||e.target.closest('button,input,select,textarea,a'))return;touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY;},{passive:true});
-  pageEl.addEventListener('touchend',e=>{if(touchStartX===null||!e.changedTouches.length)return;const dx=e.changedTouches[0].clientX-touchStartX,dy=e.changedTouches[0].clientY-touchStartY;touchStartX=touchStartY=null;if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.2)dx<0?next():prev();},{passive:true});
+  pageEl.addEventListener('touchstart',e=>{
+    pageGesture=null;
+    if(e.touches.length!==1||isPageControl(e.target)||pageIsZoomed()){
+      suppressPageClickUntil=Date.now()+450;
+      return;
+    }
+    suppressPageClickUntil=0;
+    pageGesture={x:e.touches[0].clientX,y:e.touches[0].clientY,at:Date.now()};
+  },{passive:true});
+  pageEl.addEventListener('touchcancel',()=>{
+    pageGesture=null;suppressPageClickUntil=Date.now()+450;
+  },{passive:true});
+  pageEl.addEventListener('touchend',e=>{
+    const start=pageGesture,touch=e.changedTouches[0];pageGesture=null;
+    if(!start||!touch||e.touches.length||pageIsZoomed()||hasSelection()||isPageControl(e.target))return;
+    const dx=touch.clientX-start.x,dy=touch.clientY-start.y;
+    if(Math.hypot(dx,dy)>16||Date.now()-start.at>500)suppressPageClickUntil=Date.now()+450;
+    if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.2)dx<0?next():prev();
+  },{passive:true});
   $('audioPlay').addEventListener('click',startNarration);$('voiceTest').addEventListener('click',testVoice);$('hdVoiceInstall').addEventListener('click',installHdVoices);$('hdNarrator').value=hdNarrator;$('hdNarrator').addEventListener('change',e=>{hdNarrator=e.target.value;localStorage.setItem('scribe-hd-narrator',hdNarrator);refreshHdVoiceState();});$('audioStop').addEventListener('click',()=>stopNarration(true));$('audioMiniPause').addEventListener('click',toggleNarrationPause);$('audioMiniStop').addEventListener('click',()=>stopNarration(true));
   $('speechRate').value=String(speechRate);$('speechRateValue').textContent=speechRate.toFixed(2).replace('.',',');
   $('speechRate').addEventListener('input',e=>{speechRate=Math.max(.75,Math.min(1.2,Number(e.target.value)||.92));$('speechRateValue').textContent=speechRate.toFixed(2).replace('.',',');localStorage.setItem(STORAGE.speechRate,String(speechRate));restartNarrationCurrent();});
