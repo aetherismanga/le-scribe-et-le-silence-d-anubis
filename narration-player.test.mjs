@@ -65,3 +65,13 @@ test('duration mismatch never syncs and rapid pending selections can be stopped'
   assert.equal(player.src,'');
   assert.equal(controller.section,null);
 });
+test('rapid voice changes keep the intended paragraph and playing state',()=>{
+  const {player,controller,synced}=harness();
+  controller.playFromCurrent();
+  controller.selectVoice('nora');
+  controller.selectVoice('camille');
+  player.metadata();
+  assert.equal(player.currentTime,.9);
+  assert.equal(player.paused,false);
+  assert.deepEqual(synced.at(-1),[3,4]);
+});

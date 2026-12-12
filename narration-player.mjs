@@ -35,7 +35,7 @@ export function cueAt(cues, value, key) {
 }
 
 export function setupPlayer({player, chapters, currentAnchor, syncAnchor, clearAnchor, onStatus, onSelection, initialVoice}) {
-  let section=null, voice=ids.includes(initialVoice)?initialVoice:ids[0], loaded=null, last=null, generation=0, pending=null, requestedPlay=false;
+  let section=null, voice=ids.includes(initialVoice)?initialVoice:ids[0], loaded=null, last=null, generation=0, pending=null, requestedPlay=false, requestedParagraph=0;
   function reset(){
     generation++;
     pending?.();
@@ -53,6 +53,7 @@ export function setupPlayer({player, chapters, currentAnchor, syncAnchor, clearA
     section=nextSection;voice=nextVoice;report();
     const epoch=generation;
     requestedPlay=play;
+    requestedParagraph=paragraph;
     const pos=cueAt(track.cues,paragraph,'paragraph');
     const onData=()=>{
       if(epoch!==generation||player.currentSrc!==track.url)return;
@@ -93,7 +94,7 @@ export function setupPlayer({player, chapters, currentAnchor, syncAnchor, clearA
   player.addEventListener('ended',onEnded);
   return {
     selectSection(nextSection){return select(nextSection,voice,0,false);},
-    selectVoice(nextVoice){return section!==null&&ids.includes(nextVoice)&&select(section,nextVoice,last??cueAt(loaded?.cues??[{paragraph:0,time:0}],player.currentTime,'time').paragraph,!player.paused||Boolean(pending&&requestedPlay));},
+    selectVoice(nextVoice){return section!==null&&ids.includes(nextVoice)&&select(section,nextVoice,loaded?cueAt(loaded.cues,player.currentTime,'time').paragraph:requestedParagraph,!player.paused||Boolean(pending&&requestedPlay));},
     playFromCurrent(){const [s,p]=currentAnchor().split('-').map(Number);return select(s,voice,p,true);},
     stop(){reset();section=null;player.removeAttribute('src');player.load();report();},
     get section(){return section;}, get voice(){return voice;}
