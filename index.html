@@ -399,6 +399,8 @@ body.immersive-fallback .cover-page img{
 .chapter-link.completed.active{box-shadow:inset 0 0 0 1px rgba(79,116,71,.25)}
 
 #audioDrawer{width:min(390px,100vw);max-width:100vw;overflow-x:hidden}
+#chapterNarration[hidden],#legacyNarration[hidden]{display:none!important}
+#chapterNarration label{display:block;margin-top:8px}
 #audioDrawer .drawer-body{overflow-x:hidden;padding:16px}
 #audioDrawer .audio-controls,#audioDrawer .audio-setting,#hdVoiceBox{min-width:0;max-width:100%;box-sizing:border-box}
 #audio-main{min-width:0}
@@ -610,7 +612,18 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   <div class="drawer-head"><h2>Lecture vocale</h2><button class="close-btn" data-close>×</button></div>
   <div class="drawer-body"><div class="audio-controls">
     <div class="audio-main" style="display:none" hidden><button type="button" class="primary" id="audioPlay">▶ Lire depuis ici</button><button type="button" id="audioStop">■ Arrêter</button></div>
-    <div class="audio-setting" style="border:1px solid var(--border);border-radius:10px;padding:12px">
+    <div id="chapterNarration" class="audio-setting" hidden style="border:1px solid var(--border);border-radius:10px;padding:12px">
+      <strong>Narration de synthèse</strong>
+      <label for="fullNarrationChapter">Chapitre disponible</label>
+      <select id="fullNarrationChapter"></select>
+      <label for="fullNarrationVoice">Voix</label>
+      <select id="fullNarrationVoice"></select>
+      <audio id="fullNarrationAudio" controls preload="metadata" style="width:100%;margin-top:10px" aria-label="Lecteur de narration du chapitre"></audio>
+      <button type="button" id="fullNarrationFromPage">▶ Écouter depuis cette page</button>
+      <button type="button" id="fullNarrationStop">■ Arrêter</button>
+      <p class="audio-note" id="fullNarrationStatus" role="status"></p>
+    </div>
+    <div id="legacyNarration" class="audio-setting" style="border:1px solid var(--border);border-radius:10px;padding:12px">
       <label for="chapterOneVoice">Chapitre I · Narration de synthèse</label>
       <select id="chapterOneVoice"><option value="gabriel">Gabriel</option><option value="nora">Nora</option><option value="camille">Camille</option></select>
       <audio id="chapterOneAudio" controls preload="none" style="width:100%;margin-top:10px" src="audio/macron.mp3"></audio>
@@ -943,6 +956,14 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     if(target>=1&&target<=textPages&&target!==current){current=target;render('next');}
     requestAnimationFrame(()=>highlightNarrationParagraph(sec,pi));
   }
+  window.tmfAnubisNarration=Object.freeze({
+    current:anchorFromCurrent,
+    sync:syncNarrationPage,
+    clear:clearNarrationHighlight,
+    paragraphs(section){
+      return sections[section]?.paragraphs.flatMap((p,i)=>typeof p==='string'&&p.trim()?[i]:[])??[];
+    }
+  });
   async function speakNarrationParagraph(){
     if(!narration.active)return;
     const sec=narration.section,pi=narration.paragraph;
@@ -1133,5 +1154,6 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   });
 })();
 </script>
+<script type="module" src="./anubis-narration.mjs"></script>
 </body>
 </html>
