@@ -3,6 +3,474 @@
   "book": "scribe-anubis",
   "chapters": [
     {
+      "section": 0,
+      "title": "AU LECTEUR — RAPPEL DU TOME I",
+      "voices": {
+        "gabriel": {
+          "url": "ch-0-gabriel.mp3",
+          "duration": 160.94,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 21.6
+            },
+            {
+              "paragraph": 2,
+              "time": 54.54
+            },
+            {
+              "paragraph": 3,
+              "time": 102.5
+            },
+            {
+              "paragraph": 4,
+              "time": 128.18
+            },
+            {
+              "paragraph": 5,
+              "time": 149.94
+            },
+            {
+              "paragraph": 6,
+              "time": 155.4
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-0-nora.mp3",
+          "duration": 172.06,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 22.48
+            },
+            {
+              "paragraph": 2,
+              "time": 56.06
+            },
+            {
+              "paragraph": 3,
+              "time": 108.02
+            },
+            {
+              "paragraph": 4,
+              "time": 135.46
+            },
+            {
+              "paragraph": 5,
+              "time": 158.58
+            },
+            {
+              "paragraph": 6,
+              "time": 165.88
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-0-camille.mp3",
+          "duration": 155.98,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 19.44
+            },
+            {
+              "paragraph": 2,
+              "time": 51.82
+            },
+            {
+              "paragraph": 3,
+              "time": 99.54
+            },
+            {
+              "paragraph": 4,
+              "time": 123.46
+            },
+            {
+              "paragraph": 5,
+              "time": 144.1
+            },
+            {
+              "paragraph": 6,
+              "time": 150.68
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 1,
+      "title": "PROLOGUE — LA MAIN QUI EFFACE",
+      "voices": {
+        "gabriel": {
+          "url": "ch-1-gabriel.mp3",
+          "duration": 162.04,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 3.54
+            },
+            {
+              "paragraph": 2,
+              "time": 24.26
+            },
+            {
+              "paragraph": 3,
+              "time": 25.88
+            },
+            {
+              "paragraph": 4,
+              "time": 29.1
+            },
+            {
+              "paragraph": 5,
+              "time": 46.46
+            },
+            {
+              "paragraph": 6,
+              "time": 48.48
+            },
+            {
+              "paragraph": 7,
+              "time": 60.42
+            },
+            {
+              "paragraph": 8,
+              "time": 62.52
+            },
+            {
+              "paragraph": 9,
+              "time": 69.98
+            },
+            {
+              "paragraph": 10,
+              "time": 72.16
+            },
+            {
+              "paragraph": 11,
+              "time": 79.38
+            },
+            {
+              "paragraph": 12,
+              "time": 83.88
+            },
+            {
+              "paragraph": 13,
+              "time": 91.42
+            },
+            {
+              "paragraph": 14,
+              "time": 100
+            },
+            {
+              "paragraph": 15,
+              "time": 102.26
+            },
+            {
+              "paragraph": 16,
+              "time": 104.04
+            },
+            {
+              "paragraph": 17,
+              "time": 111.1
+            },
+            {
+              "paragraph": 18,
+              "time": 112.64
+            },
+            {
+              "paragraph": 19,
+              "time": 117.22
+            },
+            {
+              "paragraph": 20,
+              "time": 126.44
+            },
+            {
+              "paragraph": 21,
+              "time": 129.18
+            },
+            {
+              "paragraph": 22,
+              "time": 131.04
+            },
+            {
+              "paragraph": 23,
+              "time": 135.7
+            },
+            {
+              "paragraph": 24,
+              "time": 142.36
+            },
+            {
+              "paragraph": 25,
+              "time": 144.94
+            },
+            {
+              "paragraph": 26,
+              "time": 146.72
+            },
+            {
+              "paragraph": 27,
+              "time": 156.74
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-1-nora.mp3",
+          "duration": 175.88,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 4.5
+            },
+            {
+              "paragraph": 2,
+              "time": 23.7
+            },
+            {
+              "paragraph": 3,
+              "time": 25.48
+            },
+            {
+              "paragraph": 4,
+              "time": 28.7
+            },
+            {
+              "paragraph": 5,
+              "time": 48.38
+            },
+            {
+              "paragraph": 6,
+              "time": 50.8
+            },
+            {
+              "paragraph": 7,
+              "time": 63.94
+            },
+            {
+              "paragraph": 8,
+              "time": 66.28
+            },
+            {
+              "paragraph": 9,
+              "time": 73.5
+            },
+            {
+              "paragraph": 10,
+              "time": 75.68
+            },
+            {
+              "paragraph": 11,
+              "time": 83.46
+            },
+            {
+              "paragraph": 12,
+              "time": 88.6
+            },
+            {
+              "paragraph": 13,
+              "time": 97.98
+            },
+            {
+              "paragraph": 14,
+              "time": 106.4
+            },
+            {
+              "paragraph": 15,
+              "time": 109.54
+            },
+            {
+              "paragraph": 16,
+              "time": 111.32
+            },
+            {
+              "paragraph": 17,
+              "time": 117.74
+            },
+            {
+              "paragraph": 18,
+              "time": 119.6
+            },
+            {
+              "paragraph": 19,
+              "time": 124.98
+            },
+            {
+              "paragraph": 20,
+              "time": 133.96
+            },
+            {
+              "paragraph": 21,
+              "time": 136.38
+            },
+            {
+              "paragraph": 22,
+              "time": 138.24
+            },
+            {
+              "paragraph": 23,
+              "time": 143.78
+            },
+            {
+              "paragraph": 24,
+              "time": 152.52
+            },
+            {
+              "paragraph": 25,
+              "time": 156.7
+            },
+            {
+              "paragraph": 26,
+              "time": 159.28
+            },
+            {
+              "paragraph": 27,
+              "time": 170.02
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-1-camille.mp3",
+          "duration": 156.12,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 3.54
+            },
+            {
+              "paragraph": 2,
+              "time": 21.54
+            },
+            {
+              "paragraph": 3,
+              "time": 23.24
+            },
+            {
+              "paragraph": 4,
+              "time": 26.62
+            },
+            {
+              "paragraph": 5,
+              "time": 42.78
+            },
+            {
+              "paragraph": 6,
+              "time": 44.96
+            },
+            {
+              "paragraph": 7,
+              "time": 55.94
+            },
+            {
+              "paragraph": 8,
+              "time": 57.88
+            },
+            {
+              "paragraph": 9,
+              "time": 63.98
+            },
+            {
+              "paragraph": 10,
+              "time": 66.56
+            },
+            {
+              "paragraph": 11,
+              "time": 73.3
+            },
+            {
+              "paragraph": 12,
+              "time": 78.36
+            },
+            {
+              "paragraph": 13,
+              "time": 86.46
+            },
+            {
+              "paragraph": 14,
+              "time": 94.56
+            },
+            {
+              "paragraph": 15,
+              "time": 96.66
+            },
+            {
+              "paragraph": 16,
+              "time": 98.68
+            },
+            {
+              "paragraph": 17,
+              "time": 105.1
+            },
+            {
+              "paragraph": 18,
+              "time": 106.72
+            },
+            {
+              "paragraph": 19,
+              "time": 111.3
+            },
+            {
+              "paragraph": 20,
+              "time": 119.64
+            },
+            {
+              "paragraph": 21,
+              "time": 122.14
+            },
+            {
+              "paragraph": 22,
+              "time": 124.88
+            },
+            {
+              "paragraph": 23,
+              "time": 129.94
+            },
+            {
+              "paragraph": 24,
+              "time": 137.24
+            },
+            {
+              "paragraph": 25,
+              "time": 139.9
+            },
+            {
+              "paragraph": 26,
+              "time": 141.68
+            },
+            {
+              "paragraph": 27,
+              "time": 150.98
+            }
+          ]
+        }
+      }
+    },
+    {
       "section": 2,
       "title": "CHAPITRE I — L’APPRENTI ET LE REGISTRE",
       "voices": {
@@ -7269,6 +7737,7290 @@
             {
               "paragraph": 61,
               "time": 408.46
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 9,
+      "title": "CHAPITRE VIII — LE FRÈRE INNOCENT",
+      "voices": {
+        "gabriel": {
+          "url": "ch-9-gabriel.mp3",
+          "duration": 335.38,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 4.82
+            },
+            {
+              "paragraph": 2,
+              "time": 25.38
+            },
+            {
+              "paragraph": 3,
+              "time": 29.72
+            },
+            {
+              "paragraph": 4,
+              "time": 32.22
+            },
+            {
+              "paragraph": 5,
+              "time": 35.28
+            },
+            {
+              "paragraph": 6,
+              "time": 36.74
+            },
+            {
+              "paragraph": 7,
+              "time": 54.1
+            },
+            {
+              "paragraph": 8,
+              "time": 55.8
+            },
+            {
+              "paragraph": 9,
+              "time": 57.9
+            },
+            {
+              "paragraph": 10,
+              "time": 59.76
+            },
+            {
+              "paragraph": 11,
+              "time": 63.94
+            },
+            {
+              "paragraph": 12,
+              "time": 69.48
+            },
+            {
+              "paragraph": 13,
+              "time": 70.54
+            },
+            {
+              "paragraph": 14,
+              "time": 82.16
+            },
+            {
+              "paragraph": 15,
+              "time": 84.18
+            },
+            {
+              "paragraph": 16,
+              "time": 103.22
+            },
+            {
+              "paragraph": 17,
+              "time": 119.46
+            },
+            {
+              "paragraph": 18,
+              "time": 122.52
+            },
+            {
+              "paragraph": 19,
+              "time": 132.3
+            },
+            {
+              "paragraph": 20,
+              "time": 136.4
+            },
+            {
+              "paragraph": 21,
+              "time": 154.4
+            },
+            {
+              "paragraph": 22,
+              "time": 160.74
+            },
+            {
+              "paragraph": 23,
+              "time": 162.76
+            },
+            {
+              "paragraph": 24,
+              "time": 185.32
+            },
+            {
+              "paragraph": 25,
+              "time": 188.54
+            },
+            {
+              "paragraph": 26,
+              "time": 191.28
+            },
+            {
+              "paragraph": 27,
+              "time": 193.22
+            },
+            {
+              "paragraph": 28,
+              "time": 195
+            },
+            {
+              "paragraph": 29,
+              "time": 196.78
+            },
+            {
+              "paragraph": 30,
+              "time": 198
+            },
+            {
+              "paragraph": 31,
+              "time": 205.62
+            },
+            {
+              "paragraph": 32,
+              "time": 210.76
+            },
+            {
+              "paragraph": 33,
+              "time": 225.64
+            },
+            {
+              "paragraph": 34,
+              "time": 227.82
+            },
+            {
+              "paragraph": 35,
+              "time": 230.16
+            },
+            {
+              "paragraph": 36,
+              "time": 232.42
+            },
+            {
+              "paragraph": 37,
+              "time": 234.2
+            },
+            {
+              "paragraph": 38,
+              "time": 237.74
+            },
+            {
+              "paragraph": 39,
+              "time": 239.52
+            },
+            {
+              "paragraph": 40,
+              "time": 248.58
+            },
+            {
+              "paragraph": 41,
+              "time": 250.76
+            },
+            {
+              "paragraph": 42,
+              "time": 252.86
+            },
+            {
+              "paragraph": 43,
+              "time": 257.04
+            },
+            {
+              "paragraph": 44,
+              "time": 260.02
+            },
+            {
+              "paragraph": 45,
+              "time": 262.44
+            },
+            {
+              "paragraph": 46,
+              "time": 281.24
+            },
+            {
+              "paragraph": 47,
+              "time": 284.54
+            },
+            {
+              "paragraph": 48,
+              "time": 286.32
+            },
+            {
+              "paragraph": 49,
+              "time": 288.42
+            },
+            {
+              "paragraph": 50,
+              "time": 289.8
+            },
+            {
+              "paragraph": 51,
+              "time": 295.98
+            },
+            {
+              "paragraph": 52,
+              "time": 300
+            },
+            {
+              "paragraph": 53,
+              "time": 302.26
+            },
+            {
+              "paragraph": 54,
+              "time": 305.24
+            },
+            {
+              "paragraph": 55,
+              "time": 309.42
+            },
+            {
+              "paragraph": 56,
+              "time": 326.46
+            },
+            {
+              "paragraph": 57,
+              "time": 332.32
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-9-nora.mp3",
+          "duration": 363.06,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.22
+            },
+            {
+              "paragraph": 2,
+              "time": 28.58
+            },
+            {
+              "paragraph": 3,
+              "time": 33
+            },
+            {
+              "paragraph": 4,
+              "time": 36.14
+            },
+            {
+              "paragraph": 5,
+              "time": 39.36
+            },
+            {
+              "paragraph": 6,
+              "time": 41.06
+            },
+            {
+              "paragraph": 7,
+              "time": 58.42
+            },
+            {
+              "paragraph": 8,
+              "time": 60.12
+            },
+            {
+              "paragraph": 9,
+              "time": 62.14
+            },
+            {
+              "paragraph": 10,
+              "time": 64
+            },
+            {
+              "paragraph": 11,
+              "time": 67.94
+            },
+            {
+              "paragraph": 12,
+              "time": 73.48
+            },
+            {
+              "paragraph": 13,
+              "time": 74.46
+            },
+            {
+              "paragraph": 14,
+              "time": 85.76
+            },
+            {
+              "paragraph": 15,
+              "time": 87.54
+            },
+            {
+              "paragraph": 16,
+              "time": 106.98
+            },
+            {
+              "paragraph": 17,
+              "time": 122.9
+            },
+            {
+              "paragraph": 18,
+              "time": 126.76
+            },
+            {
+              "paragraph": 19,
+              "time": 136.06
+            },
+            {
+              "paragraph": 20,
+              "time": 141.6
+            },
+            {
+              "paragraph": 21,
+              "time": 161.04
+            },
+            {
+              "paragraph": 22,
+              "time": 168.1
+            },
+            {
+              "paragraph": 23,
+              "time": 171.32
+            },
+            {
+              "paragraph": 24,
+              "time": 198.44
+            },
+            {
+              "paragraph": 25,
+              "time": 201.5
+            },
+            {
+              "paragraph": 26,
+              "time": 204.48
+            },
+            {
+              "paragraph": 27,
+              "time": 207.14
+            },
+            {
+              "paragraph": 28,
+              "time": 208.92
+            },
+            {
+              "paragraph": 29,
+              "time": 211.34
+            },
+            {
+              "paragraph": 30,
+              "time": 212.64
+            },
+            {
+              "paragraph": 31,
+              "time": 219.62
+            },
+            {
+              "paragraph": 32,
+              "time": 226.28
+            },
+            {
+              "paragraph": 33,
+              "time": 242.44
+            },
+            {
+              "paragraph": 34,
+              "time": 245.02
+            },
+            {
+              "paragraph": 35,
+              "time": 247.44
+            },
+            {
+              "paragraph": 36,
+              "time": 249.86
+            },
+            {
+              "paragraph": 37,
+              "time": 251.8
+            },
+            {
+              "paragraph": 38,
+              "time": 255.26
+            },
+            {
+              "paragraph": 39,
+              "time": 257.04
+            },
+            {
+              "paragraph": 40,
+              "time": 265.62
+            },
+            {
+              "paragraph": 41,
+              "time": 269.56
+            },
+            {
+              "paragraph": 42,
+              "time": 271.58
+            },
+            {
+              "paragraph": 43,
+              "time": 275.76
+            },
+            {
+              "paragraph": 44,
+              "time": 279.22
+            },
+            {
+              "paragraph": 45,
+              "time": 282.12
+            },
+            {
+              "paragraph": 46,
+              "time": 303.72
+            },
+            {
+              "paragraph": 47,
+              "time": 308.22
+            },
+            {
+              "paragraph": 48,
+              "time": 309.92
+            },
+            {
+              "paragraph": 49,
+              "time": 312.42
+            },
+            {
+              "paragraph": 50,
+              "time": 313.8
+            },
+            {
+              "paragraph": 51,
+              "time": 320.94
+            },
+            {
+              "paragraph": 52,
+              "time": 325.2
+            },
+            {
+              "paragraph": 53,
+              "time": 327.62
+            },
+            {
+              "paragraph": 54,
+              "time": 331.08
+            },
+            {
+              "paragraph": 55,
+              "time": 335.34
+            },
+            {
+              "paragraph": 56,
+              "time": 352.22
+            },
+            {
+              "paragraph": 57,
+              "time": 359.04
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-9-camille.mp3",
+          "duration": 317.86,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 4.66
+            },
+            {
+              "paragraph": 2,
+              "time": 23.3
+            },
+            {
+              "paragraph": 3,
+              "time": 27.48
+            },
+            {
+              "paragraph": 4,
+              "time": 29.9
+            },
+            {
+              "paragraph": 5,
+              "time": 32.72
+            },
+            {
+              "paragraph": 6,
+              "time": 34.26
+            },
+            {
+              "paragraph": 7,
+              "time": 51.22
+            },
+            {
+              "paragraph": 8,
+              "time": 52.84
+            },
+            {
+              "paragraph": 9,
+              "time": 54.62
+            },
+            {
+              "paragraph": 10,
+              "time": 56.8
+            },
+            {
+              "paragraph": 11,
+              "time": 59.62
+            },
+            {
+              "paragraph": 12,
+              "time": 64.68
+            },
+            {
+              "paragraph": 13,
+              "time": 65.66
+            },
+            {
+              "paragraph": 14,
+              "time": 76.56
+            },
+            {
+              "paragraph": 15,
+              "time": 78.42
+            },
+            {
+              "paragraph": 16,
+              "time": 96.18
+            },
+            {
+              "paragraph": 17,
+              "time": 111.7
+            },
+            {
+              "paragraph": 18,
+              "time": 114.84
+            },
+            {
+              "paragraph": 19,
+              "time": 123.82
+            },
+            {
+              "paragraph": 20,
+              "time": 128.72
+            },
+            {
+              "paragraph": 21,
+              "time": 145.12
+            },
+            {
+              "paragraph": 22,
+              "time": 150.66
+            },
+            {
+              "paragraph": 23,
+              "time": 152.84
+            },
+            {
+              "paragraph": 24,
+              "time": 174.76
+            },
+            {
+              "paragraph": 25,
+              "time": 177.18
+            },
+            {
+              "paragraph": 26,
+              "time": 180
+            },
+            {
+              "paragraph": 27,
+              "time": 181.86
+            },
+            {
+              "paragraph": 28,
+              "time": 183.56
+            },
+            {
+              "paragraph": 29,
+              "time": 185.26
+            },
+            {
+              "paragraph": 30,
+              "time": 186.4
+            },
+            {
+              "paragraph": 31,
+              "time": 192.5
+            },
+            {
+              "paragraph": 32,
+              "time": 197.72
+            },
+            {
+              "paragraph": 33,
+              "time": 212.76
+            },
+            {
+              "paragraph": 34,
+              "time": 214.86
+            },
+            {
+              "paragraph": 35,
+              "time": 216.48
+            },
+            {
+              "paragraph": 36,
+              "time": 218.66
+            },
+            {
+              "paragraph": 37,
+              "time": 220.68
+            },
+            {
+              "paragraph": 38,
+              "time": 223.9
+            },
+            {
+              "paragraph": 39,
+              "time": 225.6
+            },
+            {
+              "paragraph": 40,
+              "time": 234.5
+            },
+            {
+              "paragraph": 41,
+              "time": 236.76
+            },
+            {
+              "paragraph": 42,
+              "time": 238.86
+            },
+            {
+              "paragraph": 43,
+              "time": 242.72
+            },
+            {
+              "paragraph": 44,
+              "time": 245.54
+            },
+            {
+              "paragraph": 45,
+              "time": 248.04
+            },
+            {
+              "paragraph": 46,
+              "time": 265.4
+            },
+            {
+              "paragraph": 47,
+              "time": 268.7
+            },
+            {
+              "paragraph": 48,
+              "time": 270.24
+            },
+            {
+              "paragraph": 49,
+              "time": 272.34
+            },
+            {
+              "paragraph": 50,
+              "time": 273.56
+            },
+            {
+              "paragraph": 51,
+              "time": 278.54
+            },
+            {
+              "paragraph": 52,
+              "time": 283.12
+            },
+            {
+              "paragraph": 53,
+              "time": 285.94
+            },
+            {
+              "paragraph": 54,
+              "time": 289.24
+            },
+            {
+              "paragraph": 55,
+              "time": 293.18
+            },
+            {
+              "paragraph": 56,
+              "time": 308.7
+            },
+            {
+              "paragraph": 57,
+              "time": 314.96
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 10,
+      "title": "CHAPITRE IX — LES BOUCHES FERMÉES",
+      "voices": {
+        "gabriel": {
+          "url": "ch-10-gabriel.mp3",
+          "duration": 377.24,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.14
+            },
+            {
+              "paragraph": 2,
+              "time": 27.54
+            },
+            {
+              "paragraph": 3,
+              "time": 30.28
+            },
+            {
+              "paragraph": 4,
+              "time": 39.02
+            },
+            {
+              "paragraph": 5,
+              "time": 42.4
+            },
+            {
+              "paragraph": 6,
+              "time": 55.54
+            },
+            {
+              "paragraph": 7,
+              "time": 57.32
+            },
+            {
+              "paragraph": 8,
+              "time": 61.34
+            },
+            {
+              "paragraph": 9,
+              "time": 62.88
+            },
+            {
+              "paragraph": 10,
+              "time": 65.46
+            },
+            {
+              "paragraph": 11,
+              "time": 77.4
+            },
+            {
+              "paragraph": 12,
+              "time": 83.66
+            },
+            {
+              "paragraph": 13,
+              "time": 91.52
+            },
+            {
+              "paragraph": 14,
+              "time": 94.1
+            },
+            {
+              "paragraph": 15,
+              "time": 96.04
+            },
+            {
+              "paragraph": 16,
+              "time": 116.92
+            },
+            {
+              "paragraph": 17,
+              "time": 121.58
+            },
+            {
+              "paragraph": 18,
+              "time": 123.84
+            },
+            {
+              "paragraph": 19,
+              "time": 126.66
+            },
+            {
+              "paragraph": 20,
+              "time": 141.16
+            },
+            {
+              "paragraph": 21,
+              "time": 144.7
+            },
+            {
+              "paragraph": 22,
+              "time": 146.48
+            },
+            {
+              "paragraph": 23,
+              "time": 148.98
+            },
+            {
+              "paragraph": 24,
+              "time": 161.88
+            },
+            {
+              "paragraph": 25,
+              "time": 166.62
+            },
+            {
+              "paragraph": 26,
+              "time": 168.08
+            },
+            {
+              "paragraph": 27,
+              "time": 176.02
+            },
+            {
+              "paragraph": 28,
+              "time": 184.76
+            },
+            {
+              "paragraph": 29,
+              "time": 186.7
+            },
+            {
+              "paragraph": 30,
+              "time": 191.2
+            },
+            {
+              "paragraph": 31,
+              "time": 193.7
+            },
+            {
+              "paragraph": 32,
+              "time": 203.64
+            },
+            {
+              "paragraph": 33,
+              "time": 208.06
+            },
+            {
+              "paragraph": 34,
+              "time": 219.2
+            },
+            {
+              "paragraph": 35,
+              "time": 223.46
+            },
+            {
+              "paragraph": 36,
+              "time": 230.12
+            },
+            {
+              "paragraph": 37,
+              "time": 234.14
+            },
+            {
+              "paragraph": 38,
+              "time": 243.44
+            },
+            {
+              "paragraph": 39,
+              "time": 246.98
+            },
+            {
+              "paragraph": 40,
+              "time": 248.84
+            },
+            {
+              "paragraph": 41,
+              "time": 260.94
+            },
+            {
+              "paragraph": 42,
+              "time": 264.72
+            },
+            {
+              "paragraph": 43,
+              "time": 269.62
+            },
+            {
+              "paragraph": 44,
+              "time": 273.56
+            },
+            {
+              "paragraph": 45,
+              "time": 281.82
+            },
+            {
+              "paragraph": 46,
+              "time": 283.76
+            },
+            {
+              "paragraph": 47,
+              "time": 285.78
+            },
+            {
+              "paragraph": 48,
+              "time": 288.04
+            },
+            {
+              "paragraph": 49,
+              "time": 290.14
+            },
+            {
+              "paragraph": 50,
+              "time": 292.48
+            },
+            {
+              "paragraph": 51,
+              "time": 303.38
+            },
+            {
+              "paragraph": 52,
+              "time": 305.4
+            },
+            {
+              "paragraph": 53,
+              "time": 313.74
+            },
+            {
+              "paragraph": 54,
+              "time": 318
+            },
+            {
+              "paragraph": 55,
+              "time": 319.38
+            },
+            {
+              "paragraph": 56,
+              "time": 329.16
+            },
+            {
+              "paragraph": 57,
+              "time": 333.5
+            },
+            {
+              "paragraph": 58,
+              "time": 335.28
+            },
+            {
+              "paragraph": 59,
+              "time": 339.38
+            },
+            {
+              "paragraph": 60,
+              "time": 350.68
+            },
+            {
+              "paragraph": 61,
+              "time": 354.14
+            },
+            {
+              "paragraph": 62,
+              "time": 358.56
+            },
+            {
+              "paragraph": 63,
+              "time": 362.98
+            },
+            {
+              "paragraph": 64,
+              "time": 365.8
+            },
+            {
+              "paragraph": 65,
+              "time": 368.3
+            },
+            {
+              "paragraph": 66,
+              "time": 371.04
+            },
+            {
+              "paragraph": 67,
+              "time": 373.78
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-10-nora.mp3",
+          "duration": 417.32,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.22
+            },
+            {
+              "paragraph": 2,
+              "time": 29.22
+            },
+            {
+              "paragraph": 3,
+              "time": 32.04
+            },
+            {
+              "paragraph": 4,
+              "time": 41.98
+            },
+            {
+              "paragraph": 5,
+              "time": 46.24
+            },
+            {
+              "paragraph": 6,
+              "time": 61.86
+            },
+            {
+              "paragraph": 7,
+              "time": 64.12
+            },
+            {
+              "paragraph": 8,
+              "time": 68.86
+            },
+            {
+              "paragraph": 9,
+              "time": 71.12
+            },
+            {
+              "paragraph": 10,
+              "time": 74.58
+            },
+            {
+              "paragraph": 11,
+              "time": 87.4
+            },
+            {
+              "paragraph": 12,
+              "time": 94.3
+            },
+            {
+              "paragraph": 13,
+              "time": 103.36
+            },
+            {
+              "paragraph": 14,
+              "time": 106.1
+            },
+            {
+              "paragraph": 15,
+              "time": 108.12
+            },
+            {
+              "paragraph": 16,
+              "time": 131.16
+            },
+            {
+              "paragraph": 17,
+              "time": 136.14
+            },
+            {
+              "paragraph": 18,
+              "time": 139.12
+            },
+            {
+              "paragraph": 19,
+              "time": 142.66
+            },
+            {
+              "paragraph": 20,
+              "time": 159
+            },
+            {
+              "paragraph": 21,
+              "time": 163.74
+            },
+            {
+              "paragraph": 22,
+              "time": 166.88
+            },
+            {
+              "paragraph": 23,
+              "time": 169.94
+            },
+            {
+              "paragraph": 24,
+              "time": 184.68
+            },
+            {
+              "paragraph": 25,
+              "time": 189.42
+            },
+            {
+              "paragraph": 26,
+              "time": 190.8
+            },
+            {
+              "paragraph": 27,
+              "time": 198.58
+            },
+            {
+              "paragraph": 28,
+              "time": 207.96
+            },
+            {
+              "paragraph": 29,
+              "time": 210.62
+            },
+            {
+              "paragraph": 30,
+              "time": 216.08
+            },
+            {
+              "paragraph": 31,
+              "time": 218.5
+            },
+            {
+              "paragraph": 32,
+              "time": 229.08
+            },
+            {
+              "paragraph": 33,
+              "time": 233.9
+            },
+            {
+              "paragraph": 34,
+              "time": 244.48
+            },
+            {
+              "paragraph": 35,
+              "time": 249.14
+            },
+            {
+              "paragraph": 36,
+              "time": 256.2
+            },
+            {
+              "paragraph": 37,
+              "time": 260.94
+            },
+            {
+              "paragraph": 38,
+              "time": 269.52
+            },
+            {
+              "paragraph": 39,
+              "time": 273.78
+            },
+            {
+              "paragraph": 40,
+              "time": 275.88
+            },
+            {
+              "paragraph": 41,
+              "time": 288.14
+            },
+            {
+              "paragraph": 42,
+              "time": 293.04
+            },
+            {
+              "paragraph": 43,
+              "time": 298.58
+            },
+            {
+              "paragraph": 44,
+              "time": 302.76
+            },
+            {
+              "paragraph": 45,
+              "time": 312.14
+            },
+            {
+              "paragraph": 46,
+              "time": 314.16
+            },
+            {
+              "paragraph": 47,
+              "time": 316.18
+            },
+            {
+              "paragraph": 48,
+              "time": 318.68
+            },
+            {
+              "paragraph": 49,
+              "time": 321.1
+            },
+            {
+              "paragraph": 50,
+              "time": 324.56
+            },
+            {
+              "paragraph": 51,
+              "time": 335.7
+            },
+            {
+              "paragraph": 52,
+              "time": 338.2
+            },
+            {
+              "paragraph": 53,
+              "time": 346.62
+            },
+            {
+              "paragraph": 54,
+              "time": 350.88
+            },
+            {
+              "paragraph": 55,
+              "time": 352.18
+            },
+            {
+              "paragraph": 56,
+              "time": 362.12
+            },
+            {
+              "paragraph": 57,
+              "time": 366.54
+            },
+            {
+              "paragraph": 58,
+              "time": 368.32
+            },
+            {
+              "paragraph": 59,
+              "time": 372.74
+            },
+            {
+              "paragraph": 60,
+              "time": 386.44
+            },
+            {
+              "paragraph": 61,
+              "time": 390.7
+            },
+            {
+              "paragraph": 62,
+              "time": 394.96
+            },
+            {
+              "paragraph": 63,
+              "time": 401.06
+            },
+            {
+              "paragraph": 64,
+              "time": 404.44
+            },
+            {
+              "paragraph": 65,
+              "time": 407.34
+            },
+            {
+              "paragraph": 66,
+              "time": 410.24
+            },
+            {
+              "paragraph": 67,
+              "time": 413.06
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-10-camille.mp3",
+          "duration": 359.96,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.14
+            },
+            {
+              "paragraph": 2,
+              "time": 25.38
+            },
+            {
+              "paragraph": 3,
+              "time": 28.04
+            },
+            {
+              "paragraph": 4,
+              "time": 37.42
+            },
+            {
+              "paragraph": 5,
+              "time": 40.48
+            },
+            {
+              "paragraph": 6,
+              "time": 52.42
+            },
+            {
+              "paragraph": 7,
+              "time": 54.52
+            },
+            {
+              "paragraph": 8,
+              "time": 58.14
+            },
+            {
+              "paragraph": 9,
+              "time": 59.76
+            },
+            {
+              "paragraph": 10,
+              "time": 62.26
+            },
+            {
+              "paragraph": 11,
+              "time": 73.64
+            },
+            {
+              "paragraph": 12,
+              "time": 79.82
+            },
+            {
+              "paragraph": 13,
+              "time": 87.6
+            },
+            {
+              "paragraph": 14,
+              "time": 90.02
+            },
+            {
+              "paragraph": 15,
+              "time": 91.88
+            },
+            {
+              "paragraph": 16,
+              "time": 112.2
+            },
+            {
+              "paragraph": 17,
+              "time": 117.02
+            },
+            {
+              "paragraph": 18,
+              "time": 119.2
+            },
+            {
+              "paragraph": 19,
+              "time": 122.82
+            },
+            {
+              "paragraph": 20,
+              "time": 138.2
+            },
+            {
+              "paragraph": 21,
+              "time": 141.82
+            },
+            {
+              "paragraph": 22,
+              "time": 143.68
+            },
+            {
+              "paragraph": 23,
+              "time": 146.1
+            },
+            {
+              "paragraph": 24,
+              "time": 158.04
+            },
+            {
+              "paragraph": 25,
+              "time": 162.46
+            },
+            {
+              "paragraph": 26,
+              "time": 163.84
+            },
+            {
+              "paragraph": 27,
+              "time": 171.06
+            },
+            {
+              "paragraph": 28,
+              "time": 177.8
+            },
+            {
+              "paragraph": 29,
+              "time": 179.66
+            },
+            {
+              "paragraph": 30,
+              "time": 184.24
+            },
+            {
+              "paragraph": 31,
+              "time": 186.82
+            },
+            {
+              "paragraph": 32,
+              "time": 196.44
+            },
+            {
+              "paragraph": 33,
+              "time": 200.14
+            },
+            {
+              "paragraph": 34,
+              "time": 209.76
+            },
+            {
+              "paragraph": 35,
+              "time": 214.34
+            },
+            {
+              "paragraph": 36,
+              "time": 220.6
+            },
+            {
+              "paragraph": 37,
+              "time": 225.02
+            },
+            {
+              "paragraph": 38,
+              "time": 233.2
+            },
+            {
+              "paragraph": 39,
+              "time": 236.42
+            },
+            {
+              "paragraph": 40,
+              "time": 238.28
+            },
+            {
+              "paragraph": 41,
+              "time": 251.02
+            },
+            {
+              "paragraph": 42,
+              "time": 256.24
+            },
+            {
+              "paragraph": 43,
+              "time": 261.14
+            },
+            {
+              "paragraph": 44,
+              "time": 264.92
+            },
+            {
+              "paragraph": 45,
+              "time": 272.94
+            },
+            {
+              "paragraph": 46,
+              "time": 274.48
+            },
+            {
+              "paragraph": 47,
+              "time": 276.5
+            },
+            {
+              "paragraph": 48,
+              "time": 278.28
+            },
+            {
+              "paragraph": 49,
+              "time": 280.54
+            },
+            {
+              "paragraph": 50,
+              "time": 282.8
+            },
+            {
+              "paragraph": 51,
+              "time": 291.7
+            },
+            {
+              "paragraph": 52,
+              "time": 293.8
+            },
+            {
+              "paragraph": 53,
+              "time": 300.14
+            },
+            {
+              "paragraph": 54,
+              "time": 303.6
+            },
+            {
+              "paragraph": 55,
+              "time": 304.9
+            },
+            {
+              "paragraph": 56,
+              "time": 314.2
+            },
+            {
+              "paragraph": 57,
+              "time": 318.06
+            },
+            {
+              "paragraph": 58,
+              "time": 319.76
+            },
+            {
+              "paragraph": 59,
+              "time": 323.14
+            },
+            {
+              "paragraph": 60,
+              "time": 333.88
+            },
+            {
+              "paragraph": 61,
+              "time": 337.18
+            },
+            {
+              "paragraph": 62,
+              "time": 340.72
+            },
+            {
+              "paragraph": 63,
+              "time": 344.82
+            },
+            {
+              "paragraph": 64,
+              "time": 347.48
+            },
+            {
+              "paragraph": 65,
+              "time": 349.82
+            },
+            {
+              "paragraph": 66,
+              "time": 353.68
+            },
+            {
+              "paragraph": 67,
+              "time": 356.42
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 11,
+      "title": "CHAPITRE X — LA JARRE",
+      "voices": {
+        "gabriel": {
+          "url": "ch-11-gabriel.mp3",
+          "duration": 513.72,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 6.42
+            },
+            {
+              "paragraph": 2,
+              "time": 8.92
+            },
+            {
+              "paragraph": 3,
+              "time": 10.38
+            },
+            {
+              "paragraph": 4,
+              "time": 19.36
+            },
+            {
+              "paragraph": 5,
+              "time": 22.18
+            },
+            {
+              "paragraph": 6,
+              "time": 25.4
+            },
+            {
+              "paragraph": 7,
+              "time": 38.86
+            },
+            {
+              "paragraph": 8,
+              "time": 40.16
+            },
+            {
+              "paragraph": 9,
+              "time": 43.94
+            },
+            {
+              "paragraph": 10,
+              "time": 45.96
+            },
+            {
+              "paragraph": 11,
+              "time": 50.62
+            },
+            {
+              "paragraph": 12,
+              "time": 52.4
+            },
+            {
+              "paragraph": 13,
+              "time": 58.34
+            },
+            {
+              "paragraph": 14,
+              "time": 64.2
+            },
+            {
+              "paragraph": 15,
+              "time": 75.82
+            },
+            {
+              "paragraph": 16,
+              "time": 77.92
+            },
+            {
+              "paragraph": 17,
+              "time": 84.5
+            },
+            {
+              "paragraph": 18,
+              "time": 90.28
+            },
+            {
+              "paragraph": 19,
+              "time": 92.14
+            },
+            {
+              "paragraph": 20,
+              "time": 94.16
+            },
+            {
+              "paragraph": 21,
+              "time": 96.1
+            },
+            {
+              "paragraph": 22,
+              "time": 106.68
+            },
+            {
+              "paragraph": 23,
+              "time": 111.34
+            },
+            {
+              "paragraph": 24,
+              "time": 130.94
+            },
+            {
+              "paragraph": 25,
+              "time": 134.08
+            },
+            {
+              "paragraph": 26,
+              "time": 135.38
+            },
+            {
+              "paragraph": 27,
+              "time": 138.12
+            },
+            {
+              "paragraph": 28,
+              "time": 144.22
+            },
+            {
+              "paragraph": 29,
+              "time": 149.04
+            },
+            {
+              "paragraph": 30,
+              "time": 165.92
+            },
+            {
+              "paragraph": 31,
+              "time": 167.62
+            },
+            {
+              "paragraph": 32,
+              "time": 174.36
+            },
+            {
+              "paragraph": 33,
+              "time": 176.54
+            },
+            {
+              "paragraph": 34,
+              "time": 179.44
+            },
+            {
+              "paragraph": 35,
+              "time": 208.94
+            },
+            {
+              "paragraph": 36,
+              "time": 227.74
+            },
+            {
+              "paragraph": 37,
+              "time": 233.12
+            },
+            {
+              "paragraph": 38,
+              "time": 234.58
+            },
+            {
+              "paragraph": 39,
+              "time": 254.1
+            },
+            {
+              "paragraph": 40,
+              "time": 255.8
+            },
+            {
+              "paragraph": 41,
+              "time": 260.62
+            },
+            {
+              "paragraph": 42,
+              "time": 275.2
+            },
+            {
+              "paragraph": 43,
+              "time": 279.86
+            },
+            {
+              "paragraph": 44,
+              "time": 288.6
+            },
+            {
+              "paragraph": 45,
+              "time": 291.02
+            },
+            {
+              "paragraph": 46,
+              "time": 296.48
+            },
+            {
+              "paragraph": 47,
+              "time": 300.02
+            },
+            {
+              "paragraph": 48,
+              "time": 301.48
+            },
+            {
+              "paragraph": 49,
+              "time": 318.52
+            },
+            {
+              "paragraph": 50,
+              "time": 320.62
+            },
+            {
+              "paragraph": 51,
+              "time": 322.56
+            },
+            {
+              "paragraph": 52,
+              "time": 341.84
+            },
+            {
+              "paragraph": 53,
+              "time": 344.9
+            },
+            {
+              "paragraph": 54,
+              "time": 353.16
+            },
+            {
+              "paragraph": 55,
+              "time": 360.62
+            },
+            {
+              "paragraph": 56,
+              "time": 364.8
+            },
+            {
+              "paragraph": 57,
+              "time": 367.38
+            },
+            {
+              "paragraph": 58,
+              "time": 377.64
+            },
+            {
+              "paragraph": 59,
+              "time": 381.82
+            },
+            {
+              "paragraph": 60,
+              "time": 392.56
+            },
+            {
+              "paragraph": 61,
+              "time": 394.58
+            },
+            {
+              "paragraph": 62,
+              "time": 407.56
+            },
+            {
+              "paragraph": 63,
+              "time": 411.98
+            },
+            {
+              "paragraph": 64,
+              "time": 414.32
+            },
+            {
+              "paragraph": 65,
+              "time": 426.02
+            },
+            {
+              "paragraph": 66,
+              "time": 432.6
+            },
+            {
+              "paragraph": 67,
+              "time": 446.62
+            },
+            {
+              "paragraph": 68,
+              "time": 448.08
+            },
+            {
+              "paragraph": 69,
+              "time": 449.78
+            },
+            {
+              "paragraph": 70,
+              "time": 452.2
+            },
+            {
+              "paragraph": 71,
+              "time": 456.38
+            },
+            {
+              "paragraph": 72,
+              "time": 458.8
+            },
+            {
+              "paragraph": 73,
+              "time": 460.34
+            },
+            {
+              "paragraph": 74,
+              "time": 462.36
+            },
+            {
+              "paragraph": 75,
+              "time": 464.22
+            },
+            {
+              "paragraph": 76,
+              "time": 483.82
+            },
+            {
+              "paragraph": 77,
+              "time": 487.76
+            },
+            {
+              "paragraph": 78,
+              "time": 491.3
+            },
+            {
+              "paragraph": 79,
+              "time": 497.88
+            },
+            {
+              "paragraph": 80,
+              "time": 499.58
+            },
+            {
+              "paragraph": 81,
+              "time": 508.08
+            },
+            {
+              "paragraph": 82,
+              "time": 509.86
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-11-nora.mp3",
+          "duration": 560.12,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 6.5
+            },
+            {
+              "paragraph": 2,
+              "time": 10.04
+            },
+            {
+              "paragraph": 3,
+              "time": 11.66
+            },
+            {
+              "paragraph": 4,
+              "time": 21.44
+            },
+            {
+              "paragraph": 5,
+              "time": 24.34
+            },
+            {
+              "paragraph": 6,
+              "time": 27.96
+            },
+            {
+              "paragraph": 7,
+              "time": 43.18
+            },
+            {
+              "paragraph": 8,
+              "time": 44.48
+            },
+            {
+              "paragraph": 9,
+              "time": 48.1
+            },
+            {
+              "paragraph": 10,
+              "time": 50.28
+            },
+            {
+              "paragraph": 11,
+              "time": 55.26
+            },
+            {
+              "paragraph": 12,
+              "time": 57.12
+            },
+            {
+              "paragraph": 13,
+              "time": 62.74
+            },
+            {
+              "paragraph": 14,
+              "time": 69.24
+            },
+            {
+              "paragraph": 15,
+              "time": 80.3
+            },
+            {
+              "paragraph": 16,
+              "time": 83.28
+            },
+            {
+              "paragraph": 17,
+              "time": 90.9
+            },
+            {
+              "paragraph": 18,
+              "time": 98.36
+            },
+            {
+              "paragraph": 19,
+              "time": 100.06
+            },
+            {
+              "paragraph": 20,
+              "time": 102.64
+            },
+            {
+              "paragraph": 21,
+              "time": 104.82
+            },
+            {
+              "paragraph": 22,
+              "time": 116.52
+            },
+            {
+              "paragraph": 23,
+              "time": 122.54
+            },
+            {
+              "paragraph": 24,
+              "time": 142.62
+            },
+            {
+              "paragraph": 25,
+              "time": 146.56
+            },
+            {
+              "paragraph": 26,
+              "time": 147.86
+            },
+            {
+              "paragraph": 27,
+              "time": 150.76
+            },
+            {
+              "paragraph": 28,
+              "time": 158.22
+            },
+            {
+              "paragraph": 29,
+              "time": 163.68
+            },
+            {
+              "paragraph": 30,
+              "time": 180.8
+            },
+            {
+              "paragraph": 31,
+              "time": 182.74
+            },
+            {
+              "paragraph": 32,
+              "time": 191.16
+            },
+            {
+              "paragraph": 33,
+              "time": 193.66
+            },
+            {
+              "paragraph": 34,
+              "time": 197.04
+            },
+            {
+              "paragraph": 35,
+              "time": 227.74
+            },
+            {
+              "paragraph": 36,
+              "time": 248.7
+            },
+            {
+              "paragraph": 37,
+              "time": 256.32
+            },
+            {
+              "paragraph": 38,
+              "time": 257.86
+            },
+            {
+              "paragraph": 39,
+              "time": 278.58
+            },
+            {
+              "paragraph": 40,
+              "time": 281.56
+            },
+            {
+              "paragraph": 41,
+              "time": 287.18
+            },
+            {
+              "paragraph": 42,
+              "time": 303.04
+            },
+            {
+              "paragraph": 43,
+              "time": 307.94
+            },
+            {
+              "paragraph": 44,
+              "time": 317.32
+            },
+            {
+              "paragraph": 45,
+              "time": 320.3
+            },
+            {
+              "paragraph": 46,
+              "time": 326.24
+            },
+            {
+              "paragraph": 47,
+              "time": 329.7
+            },
+            {
+              "paragraph": 48,
+              "time": 331.64
+            },
+            {
+              "paragraph": 49,
+              "time": 348.36
+            },
+            {
+              "paragraph": 50,
+              "time": 350.54
+            },
+            {
+              "paragraph": 51,
+              "time": 352.64
+            },
+            {
+              "paragraph": 52,
+              "time": 373.92
+            },
+            {
+              "paragraph": 53,
+              "time": 377.06
+            },
+            {
+              "paragraph": 54,
+              "time": 385.64
+            },
+            {
+              "paragraph": 55,
+              "time": 394.54
+            },
+            {
+              "paragraph": 56,
+              "time": 398.48
+            },
+            {
+              "paragraph": 57,
+              "time": 402.02
+            },
+            {
+              "paragraph": 58,
+              "time": 413.4
+            },
+            {
+              "paragraph": 59,
+              "time": 417.58
+            },
+            {
+              "paragraph": 60,
+              "time": 430.08
+            },
+            {
+              "paragraph": 61,
+              "time": 431.86
+            },
+            {
+              "paragraph": 62,
+              "time": 446.84
+            },
+            {
+              "paragraph": 63,
+              "time": 451.26
+            },
+            {
+              "paragraph": 64,
+              "time": 454.48
+            },
+            {
+              "paragraph": 65,
+              "time": 467.78
+            },
+            {
+              "paragraph": 66,
+              "time": 475.4
+            },
+            {
+              "paragraph": 67,
+              "time": 489.98
+            },
+            {
+              "paragraph": 68,
+              "time": 491.52
+            },
+            {
+              "paragraph": 69,
+              "time": 493.06
+            },
+            {
+              "paragraph": 70,
+              "time": 495.08
+            },
+            {
+              "paragraph": 71,
+              "time": 500.54
+            },
+            {
+              "paragraph": 72,
+              "time": 503.6
+            },
+            {
+              "paragraph": 73,
+              "time": 505.3
+            },
+            {
+              "paragraph": 74,
+              "time": 507.56
+            },
+            {
+              "paragraph": 75,
+              "time": 509.9
+            },
+            {
+              "paragraph": 76,
+              "time": 529.18
+            },
+            {
+              "paragraph": 77,
+              "time": 533.36
+            },
+            {
+              "paragraph": 78,
+              "time": 537.94
+            },
+            {
+              "paragraph": 79,
+              "time": 544.2
+            },
+            {
+              "paragraph": 80,
+              "time": 545.98
+            },
+            {
+              "paragraph": 81,
+              "time": 553.84
+            },
+            {
+              "paragraph": 82,
+              "time": 555.62
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-11-camille.mp3",
+          "duration": 482.12,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.38
+            },
+            {
+              "paragraph": 2,
+              "time": 7.72
+            },
+            {
+              "paragraph": 3,
+              "time": 9.02
+            },
+            {
+              "paragraph": 4,
+              "time": 18.32
+            },
+            {
+              "paragraph": 5,
+              "time": 20.82
+            },
+            {
+              "paragraph": 6,
+              "time": 23.64
+            },
+            {
+              "paragraph": 7,
+              "time": 36.22
+            },
+            {
+              "paragraph": 8,
+              "time": 37.36
+            },
+            {
+              "paragraph": 9,
+              "time": 40.98
+            },
+            {
+              "paragraph": 10,
+              "time": 42.6
+            },
+            {
+              "paragraph": 11,
+              "time": 46.46
+            },
+            {
+              "paragraph": 12,
+              "time": 48.24
+            },
+            {
+              "paragraph": 13,
+              "time": 52.98
+            },
+            {
+              "paragraph": 14,
+              "time": 58.84
+            },
+            {
+              "paragraph": 15,
+              "time": 69.5
+            },
+            {
+              "paragraph": 16,
+              "time": 71.44
+            },
+            {
+              "paragraph": 17,
+              "time": 77.62
+            },
+            {
+              "paragraph": 18,
+              "time": 83.4
+            },
+            {
+              "paragraph": 19,
+              "time": 85.58
+            },
+            {
+              "paragraph": 20,
+              "time": 87.84
+            },
+            {
+              "paragraph": 21,
+              "time": 89.54
+            },
+            {
+              "paragraph": 22,
+              "time": 100.04
+            },
+            {
+              "paragraph": 23,
+              "time": 104.94
+            },
+            {
+              "paragraph": 24,
+              "time": 121.1
+            },
+            {
+              "paragraph": 25,
+              "time": 124.16
+            },
+            {
+              "paragraph": 26,
+              "time": 125.54
+            },
+            {
+              "paragraph": 27,
+              "time": 128.6
+            },
+            {
+              "paragraph": 28,
+              "time": 134.7
+            },
+            {
+              "paragraph": 29,
+              "time": 139.52
+            },
+            {
+              "paragraph": 30,
+              "time": 154.96
+            },
+            {
+              "paragraph": 31,
+              "time": 156.66
+            },
+            {
+              "paragraph": 32,
+              "time": 163.48
+            },
+            {
+              "paragraph": 33,
+              "time": 165.74
+            },
+            {
+              "paragraph": 34,
+              "time": 168.4
+            },
+            {
+              "paragraph": 35,
+              "time": 195.58
+            },
+            {
+              "paragraph": 36,
+              "time": 211.42
+            },
+            {
+              "paragraph": 37,
+              "time": 216.88
+            },
+            {
+              "paragraph": 38,
+              "time": 218.42
+            },
+            {
+              "paragraph": 39,
+              "time": 236.98
+            },
+            {
+              "paragraph": 40,
+              "time": 238.6
+            },
+            {
+              "paragraph": 41,
+              "time": 244.62
+            },
+            {
+              "paragraph": 42,
+              "time": 258.08
+            },
+            {
+              "paragraph": 43,
+              "time": 262.34
+            },
+            {
+              "paragraph": 44,
+              "time": 271.32
+            },
+            {
+              "paragraph": 45,
+              "time": 273.66
+            },
+            {
+              "paragraph": 46,
+              "time": 277.92
+            },
+            {
+              "paragraph": 47,
+              "time": 281.22
+            },
+            {
+              "paragraph": 48,
+              "time": 282.6
+            },
+            {
+              "paragraph": 49,
+              "time": 297
+            },
+            {
+              "paragraph": 50,
+              "time": 299.18
+            },
+            {
+              "paragraph": 51,
+              "time": 301.12
+            },
+            {
+              "paragraph": 52,
+              "time": 317.28
+            },
+            {
+              "paragraph": 53,
+              "time": 320.1
+            },
+            {
+              "paragraph": 54,
+              "time": 326.92
+            },
+            {
+              "paragraph": 55,
+              "time": 335.18
+            },
+            {
+              "paragraph": 56,
+              "time": 338.72
+            },
+            {
+              "paragraph": 57,
+              "time": 341.46
+            },
+            {
+              "paragraph": 58,
+              "time": 352.52
+            },
+            {
+              "paragraph": 59,
+              "time": 355.74
+            },
+            {
+              "paragraph": 60,
+              "time": 366.08
+            },
+            {
+              "paragraph": 61,
+              "time": 367.94
+            },
+            {
+              "paragraph": 62,
+              "time": 381.64
+            },
+            {
+              "paragraph": 63,
+              "time": 385.34
+            },
+            {
+              "paragraph": 64,
+              "time": 387.68
+            },
+            {
+              "paragraph": 65,
+              "time": 398.98
+            },
+            {
+              "paragraph": 66,
+              "time": 405.64
+            },
+            {
+              "paragraph": 67,
+              "time": 417.58
+            },
+            {
+              "paragraph": 68,
+              "time": 419.12
+            },
+            {
+              "paragraph": 69,
+              "time": 420.66
+            },
+            {
+              "paragraph": 70,
+              "time": 422.68
+            },
+            {
+              "paragraph": 71,
+              "time": 426.62
+            },
+            {
+              "paragraph": 72,
+              "time": 428.88
+            },
+            {
+              "paragraph": 73,
+              "time": 430.5
+            },
+            {
+              "paragraph": 74,
+              "time": 432.36
+            },
+            {
+              "paragraph": 75,
+              "time": 434.14
+            },
+            {
+              "paragraph": 76,
+              "time": 452.94
+            },
+            {
+              "paragraph": 77,
+              "time": 456.96
+            },
+            {
+              "paragraph": 78,
+              "time": 460.58
+            },
+            {
+              "paragraph": 79,
+              "time": 466.76
+            },
+            {
+              "paragraph": 80,
+              "time": 468.62
+            },
+            {
+              "paragraph": 81,
+              "time": 476.32
+            },
+            {
+              "paragraph": 82,
+              "time": 478.26
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 12,
+      "title": "CHAPITRE XI — SENNEDJEM",
+      "voices": {
+        "gabriel": {
+          "url": "ch-12-gabriel.mp3",
+          "duration": 363.9,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 11.7
+            },
+            {
+              "paragraph": 2,
+              "time": 17.32
+            },
+            {
+              "paragraph": 3,
+              "time": 35.56
+            },
+            {
+              "paragraph": 4,
+              "time": 40.94
+            },
+            {
+              "paragraph": 5,
+              "time": 61.66
+            },
+            {
+              "paragraph": 6,
+              "time": 66.96
+            },
+            {
+              "paragraph": 7,
+              "time": 72.18
+            },
+            {
+              "paragraph": 8,
+              "time": 74.6
+            },
+            {
+              "paragraph": 9,
+              "time": 84.06
+            },
+            {
+              "paragraph": 10,
+              "time": 86.56
+            },
+            {
+              "paragraph": 11,
+              "time": 88.66
+            },
+            {
+              "paragraph": 12,
+              "time": 90.68
+            },
+            {
+              "paragraph": 13,
+              "time": 93.1
+            },
+            {
+              "paragraph": 14,
+              "time": 103.04
+            },
+            {
+              "paragraph": 15,
+              "time": 105.78
+            },
+            {
+              "paragraph": 16,
+              "time": 109.64
+            },
+            {
+              "paragraph": 17,
+              "time": 117.34
+            },
+            {
+              "paragraph": 18,
+              "time": 118.88
+            },
+            {
+              "paragraph": 19,
+              "time": 125.78
+            },
+            {
+              "paragraph": 20,
+              "time": 131.48
+            },
+            {
+              "paragraph": 21,
+              "time": 147.4
+            },
+            {
+              "paragraph": 22,
+              "time": 149.82
+            },
+            {
+              "paragraph": 23,
+              "time": 155.84
+            },
+            {
+              "paragraph": 24,
+              "time": 157.78
+            },
+            {
+              "paragraph": 25,
+              "time": 165.56
+            },
+            {
+              "paragraph": 26,
+              "time": 168.3
+            },
+            {
+              "paragraph": 27,
+              "time": 176
+            },
+            {
+              "paragraph": 28,
+              "time": 178.9
+            },
+            {
+              "paragraph": 29,
+              "time": 180.04
+            },
+            {
+              "paragraph": 30,
+              "time": 181.18
+            },
+            {
+              "paragraph": 31,
+              "time": 184.64
+            },
+            {
+              "paragraph": 32,
+              "time": 186.98
+            },
+            {
+              "paragraph": 33,
+              "time": 198.68
+            },
+            {
+              "paragraph": 34,
+              "time": 201.1
+            },
+            {
+              "paragraph": 35,
+              "time": 203.04
+            },
+            {
+              "paragraph": 36,
+              "time": 205.62
+            },
+            {
+              "paragraph": 37,
+              "time": 221.46
+            },
+            {
+              "paragraph": 38,
+              "time": 225.08
+            },
+            {
+              "paragraph": 39,
+              "time": 226.54
+            },
+            {
+              "paragraph": 40,
+              "time": 231.36
+            },
+            {
+              "paragraph": 41,
+              "time": 235.3
+            },
+            {
+              "paragraph": 42,
+              "time": 252.74
+            },
+            {
+              "paragraph": 43,
+              "time": 254.76
+            },
+            {
+              "paragraph": 44,
+              "time": 270.2
+            },
+            {
+              "paragraph": 45,
+              "time": 272.38
+            },
+            {
+              "paragraph": 46,
+              "time": 277.36
+            },
+            {
+              "paragraph": 47,
+              "time": 279.54
+            },
+            {
+              "paragraph": 48,
+              "time": 281.88
+            },
+            {
+              "paragraph": 49,
+              "time": 288.38
+            },
+            {
+              "paragraph": 50,
+              "time": 289.84
+            },
+            {
+              "paragraph": 51,
+              "time": 300.02
+            },
+            {
+              "paragraph": 52,
+              "time": 302.36
+            },
+            {
+              "paragraph": 53,
+              "time": 306.22
+            },
+            {
+              "paragraph": 54,
+              "time": 316.56
+            },
+            {
+              "paragraph": 55,
+              "time": 317.94
+            },
+            {
+              "paragraph": 56,
+              "time": 319.8
+            },
+            {
+              "paragraph": 57,
+              "time": 331.34
+            },
+            {
+              "paragraph": 58,
+              "time": 333.12
+            },
+            {
+              "paragraph": 59,
+              "time": 336.66
+            },
+            {
+              "paragraph": 60,
+              "time": 348.6
+            },
+            {
+              "paragraph": 61,
+              "time": 352.3
+            },
+            {
+              "paragraph": 62,
+              "time": 354.16
+            },
+            {
+              "paragraph": 63,
+              "time": 357.54
+            },
+            {
+              "paragraph": 64,
+              "time": 360.36
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-12-nora.mp3",
+          "duration": 399.58,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 12.26
+            },
+            {
+              "paragraph": 2,
+              "time": 17.96
+            },
+            {
+              "paragraph": 3,
+              "time": 37.72
+            },
+            {
+              "paragraph": 4,
+              "time": 43.1
+            },
+            {
+              "paragraph": 5,
+              "time": 65.9
+            },
+            {
+              "paragraph": 6,
+              "time": 71.44
+            },
+            {
+              "paragraph": 7,
+              "time": 77.38
+            },
+            {
+              "paragraph": 8,
+              "time": 79.96
+            },
+            {
+              "paragraph": 9,
+              "time": 91.74
+            },
+            {
+              "paragraph": 10,
+              "time": 94.64
+            },
+            {
+              "paragraph": 11,
+              "time": 96.82
+            },
+            {
+              "paragraph": 12,
+              "time": 99.32
+            },
+            {
+              "paragraph": 13,
+              "time": 101.9
+            },
+            {
+              "paragraph": 14,
+              "time": 113.44
+            },
+            {
+              "paragraph": 15,
+              "time": 116.9
+            },
+            {
+              "paragraph": 16,
+              "time": 121.16
+            },
+            {
+              "paragraph": 17,
+              "time": 129.1
+            },
+            {
+              "paragraph": 18,
+              "time": 130.64
+            },
+            {
+              "paragraph": 19,
+              "time": 138.42
+            },
+            {
+              "paragraph": 20,
+              "time": 143.64
+            },
+            {
+              "paragraph": 21,
+              "time": 163.16
+            },
+            {
+              "paragraph": 22,
+              "time": 166.22
+            },
+            {
+              "paragraph": 23,
+              "time": 173.04
+            },
+            {
+              "paragraph": 24,
+              "time": 174.82
+            },
+            {
+              "paragraph": 25,
+              "time": 185.32
+            },
+            {
+              "paragraph": 26,
+              "time": 188.3
+            },
+            {
+              "paragraph": 27,
+              "time": 195.36
+            },
+            {
+              "paragraph": 28,
+              "time": 199.14
+            },
+            {
+              "paragraph": 29,
+              "time": 200.28
+            },
+            {
+              "paragraph": 30,
+              "time": 201.34
+            },
+            {
+              "paragraph": 31,
+              "time": 205.68
+            },
+            {
+              "paragraph": 32,
+              "time": 208.1
+            },
+            {
+              "paragraph": 33,
+              "time": 219.56
+            },
+            {
+              "paragraph": 34,
+              "time": 221.98
+            },
+            {
+              "paragraph": 35,
+              "time": 224.8
+            },
+            {
+              "paragraph": 36,
+              "time": 227.54
+            },
+            {
+              "paragraph": 37,
+              "time": 244.02
+            },
+            {
+              "paragraph": 38,
+              "time": 247.56
+            },
+            {
+              "paragraph": 39,
+              "time": 249.02
+            },
+            {
+              "paragraph": 40,
+              "time": 253.12
+            },
+            {
+              "paragraph": 41,
+              "time": 256.98
+            },
+            {
+              "paragraph": 42,
+              "time": 277.46
+            },
+            {
+              "paragraph": 43,
+              "time": 280.44
+            },
+            {
+              "paragraph": 44,
+              "time": 295.8
+            },
+            {
+              "paragraph": 45,
+              "time": 297.58
+            },
+            {
+              "paragraph": 46,
+              "time": 303.28
+            },
+            {
+              "paragraph": 47,
+              "time": 305.38
+            },
+            {
+              "paragraph": 48,
+              "time": 308.12
+            },
+            {
+              "paragraph": 49,
+              "time": 315.82
+            },
+            {
+              "paragraph": 50,
+              "time": 318
+            },
+            {
+              "paragraph": 51,
+              "time": 327.54
+            },
+            {
+              "paragraph": 52,
+              "time": 329.72
+            },
+            {
+              "paragraph": 53,
+              "time": 334.62
+            },
+            {
+              "paragraph": 54,
+              "time": 345.92
+            },
+            {
+              "paragraph": 55,
+              "time": 347.3
+            },
+            {
+              "paragraph": 56,
+              "time": 349.96
+            },
+            {
+              "paragraph": 57,
+              "time": 361.18
+            },
+            {
+              "paragraph": 58,
+              "time": 363.36
+            },
+            {
+              "paragraph": 59,
+              "time": 368.02
+            },
+            {
+              "paragraph": 60,
+              "time": 379.88
+            },
+            {
+              "paragraph": 61,
+              "time": 384.46
+            },
+            {
+              "paragraph": 62,
+              "time": 386.96
+            },
+            {
+              "paragraph": 63,
+              "time": 391.06
+            },
+            {
+              "paragraph": 64,
+              "time": 394.92
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-12-camille.mp3",
+          "duration": 350.14,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 11.14
+            },
+            {
+              "paragraph": 2,
+              "time": 16.28
+            },
+            {
+              "paragraph": 3,
+              "time": 35.16
+            },
+            {
+              "paragraph": 4,
+              "time": 40.06
+            },
+            {
+              "paragraph": 5,
+              "time": 60.78
+            },
+            {
+              "paragraph": 6,
+              "time": 66.4
+            },
+            {
+              "paragraph": 7,
+              "time": 70.66
+            },
+            {
+              "paragraph": 8,
+              "time": 72.92
+            },
+            {
+              "paragraph": 9,
+              "time": 83.66
+            },
+            {
+              "paragraph": 10,
+              "time": 86.08
+            },
+            {
+              "paragraph": 11,
+              "time": 88.1
+            },
+            {
+              "paragraph": 12,
+              "time": 90.12
+            },
+            {
+              "paragraph": 13,
+              "time": 92.22
+            },
+            {
+              "paragraph": 14,
+              "time": 102.8
+            },
+            {
+              "paragraph": 15,
+              "time": 105.46
+            },
+            {
+              "paragraph": 16,
+              "time": 108.84
+            },
+            {
+              "paragraph": 17,
+              "time": 116.94
+            },
+            {
+              "paragraph": 18,
+              "time": 118.48
+            },
+            {
+              "paragraph": 19,
+              "time": 124.66
+            },
+            {
+              "paragraph": 20,
+              "time": 130.04
+            },
+            {
+              "paragraph": 21,
+              "time": 146.12
+            },
+            {
+              "paragraph": 22,
+              "time": 148.86
+            },
+            {
+              "paragraph": 23,
+              "time": 154.72
+            },
+            {
+              "paragraph": 24,
+              "time": 156.66
+            },
+            {
+              "paragraph": 25,
+              "time": 164.52
+            },
+            {
+              "paragraph": 26,
+              "time": 166.94
+            },
+            {
+              "paragraph": 27,
+              "time": 174.64
+            },
+            {
+              "paragraph": 28,
+              "time": 177.62
+            },
+            {
+              "paragraph": 29,
+              "time": 178.68
+            },
+            {
+              "paragraph": 30,
+              "time": 179.66
+            },
+            {
+              "paragraph": 31,
+              "time": 183.36
+            },
+            {
+              "paragraph": 32,
+              "time": 185.54
+            },
+            {
+              "paragraph": 33,
+              "time": 194.92
+            },
+            {
+              "paragraph": 34,
+              "time": 196.94
+            },
+            {
+              "paragraph": 35,
+              "time": 198.8
+            },
+            {
+              "paragraph": 36,
+              "time": 201.06
+            },
+            {
+              "paragraph": 37,
+              "time": 216.26
+            },
+            {
+              "paragraph": 38,
+              "time": 219.16
+            },
+            {
+              "paragraph": 39,
+              "time": 220.78
+            },
+            {
+              "paragraph": 40,
+              "time": 224.96
+            },
+            {
+              "paragraph": 41,
+              "time": 228.66
+            },
+            {
+              "paragraph": 42,
+              "time": 245.3
+            },
+            {
+              "paragraph": 43,
+              "time": 247.4
+            },
+            {
+              "paragraph": 44,
+              "time": 261.72
+            },
+            {
+              "paragraph": 45,
+              "time": 263.42
+            },
+            {
+              "paragraph": 46,
+              "time": 267.92
+            },
+            {
+              "paragraph": 47,
+              "time": 269.78
+            },
+            {
+              "paragraph": 48,
+              "time": 272.2
+            },
+            {
+              "paragraph": 49,
+              "time": 277.98
+            },
+            {
+              "paragraph": 50,
+              "time": 279.44
+            },
+            {
+              "paragraph": 51,
+              "time": 289.78
+            },
+            {
+              "paragraph": 52,
+              "time": 292.04
+            },
+            {
+              "paragraph": 53,
+              "time": 295.74
+            },
+            {
+              "paragraph": 54,
+              "time": 304.08
+            },
+            {
+              "paragraph": 55,
+              "time": 305.38
+            },
+            {
+              "paragraph": 56,
+              "time": 307.4
+            },
+            {
+              "paragraph": 57,
+              "time": 318.38
+            },
+            {
+              "paragraph": 58,
+              "time": 320
+            },
+            {
+              "paragraph": 59,
+              "time": 323.62
+            },
+            {
+              "paragraph": 60,
+              "time": 333.8
+            },
+            {
+              "paragraph": 61,
+              "time": 337.82
+            },
+            {
+              "paragraph": 62,
+              "time": 339.68
+            },
+            {
+              "paragraph": 63,
+              "time": 343.54
+            },
+            {
+              "paragraph": 64,
+              "time": 346.52
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 13,
+      "title": "CHAPITRE XII — LE NOM DE NÉFERET",
+      "voices": {
+        "gabriel": {
+          "url": "ch-13-gabriel.mp3",
+          "duration": 375.04,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.14
+            },
+            {
+              "paragraph": 2,
+              "time": 20.84
+            },
+            {
+              "paragraph": 3,
+              "time": 23.26
+            },
+            {
+              "paragraph": 4,
+              "time": 29.68
+            },
+            {
+              "paragraph": 5,
+              "time": 37.86
+            },
+            {
+              "paragraph": 6,
+              "time": 39.8
+            },
+            {
+              "paragraph": 7,
+              "time": 46.54
+            },
+            {
+              "paragraph": 8,
+              "time": 47.76
+            },
+            {
+              "paragraph": 9,
+              "time": 58.58
+            },
+            {
+              "paragraph": 10,
+              "time": 60.04
+            },
+            {
+              "paragraph": 11,
+              "time": 64.14
+            },
+            {
+              "paragraph": 12,
+              "time": 67.36
+            },
+            {
+              "paragraph": 13,
+              "time": 87.52
+            },
+            {
+              "paragraph": 14,
+              "time": 89.3
+            },
+            {
+              "paragraph": 15,
+              "time": 99.8
+            },
+            {
+              "paragraph": 16,
+              "time": 101.9
+            },
+            {
+              "paragraph": 17,
+              "time": 103.2
+            },
+            {
+              "paragraph": 18,
+              "time": 112.02
+            },
+            {
+              "paragraph": 19,
+              "time": 116.12
+            },
+            {
+              "paragraph": 20,
+              "time": 117.18
+            },
+            {
+              "paragraph": 21,
+              "time": 118.56
+            },
+            {
+              "paragraph": 22,
+              "time": 129.46
+            },
+            {
+              "paragraph": 23,
+              "time": 140.44
+            },
+            {
+              "paragraph": 24,
+              "time": 146.7
+            },
+            {
+              "paragraph": 25,
+              "time": 148.88
+            },
+            {
+              "paragraph": 26,
+              "time": 150.18
+            },
+            {
+              "paragraph": 27,
+              "time": 157.96
+            },
+            {
+              "paragraph": 28,
+              "time": 159.82
+            },
+            {
+              "paragraph": 29,
+              "time": 164
+            },
+            {
+              "paragraph": 30,
+              "time": 165.38
+            },
+            {
+              "paragraph": 31,
+              "time": 167
+            },
+            {
+              "paragraph": 32,
+              "time": 182.76
+            },
+            {
+              "paragraph": 33,
+              "time": 194.14
+            },
+            {
+              "paragraph": 34,
+              "time": 196.64
+            },
+            {
+              "paragraph": 35,
+              "time": 199.94
+            },
+            {
+              "paragraph": 36,
+              "time": 205.8
+            },
+            {
+              "paragraph": 37,
+              "time": 207.1
+            },
+            {
+              "paragraph": 38,
+              "time": 209.12
+            },
+            {
+              "paragraph": 39,
+              "time": 222.58
+            },
+            {
+              "paragraph": 40,
+              "time": 225.48
+            },
+            {
+              "paragraph": 41,
+              "time": 228.54
+            },
+            {
+              "paragraph": 42,
+              "time": 230
+            },
+            {
+              "paragraph": 43,
+              "time": 247.2
+            },
+            {
+              "paragraph": 44,
+              "time": 248.82
+            },
+            {
+              "paragraph": 45,
+              "time": 251.48
+            },
+            {
+              "paragraph": 46,
+              "time": 257.82
+            },
+            {
+              "paragraph": 47,
+              "time": 259.04
+            },
+            {
+              "paragraph": 48,
+              "time": 260.34
+            },
+            {
+              "paragraph": 49,
+              "time": 264.2
+            },
+            {
+              "paragraph": 50,
+              "time": 277.9
+            },
+            {
+              "paragraph": 51,
+              "time": 280.4
+            },
+            {
+              "paragraph": 52,
+              "time": 289.54
+            },
+            {
+              "paragraph": 53,
+              "time": 292.44
+            },
+            {
+              "paragraph": 54,
+              "time": 295.26
+            },
+            {
+              "paragraph": 55,
+              "time": 297.28
+            },
+            {
+              "paragraph": 56,
+              "time": 299.54
+            },
+            {
+              "paragraph": 57,
+              "time": 302.92
+            },
+            {
+              "paragraph": 58,
+              "time": 305.34
+            },
+            {
+              "paragraph": 59,
+              "time": 307.28
+            },
+            {
+              "paragraph": 60,
+              "time": 316.42
+            },
+            {
+              "paragraph": 61,
+              "time": 319
+            },
+            {
+              "paragraph": 62,
+              "time": 320.14
+            },
+            {
+              "paragraph": 63,
+              "time": 321.84
+            },
+            {
+              "paragraph": 64,
+              "time": 330.9
+            },
+            {
+              "paragraph": 65,
+              "time": 333.56
+            },
+            {
+              "paragraph": 66,
+              "time": 334.7
+            },
+            {
+              "paragraph": 67,
+              "time": 346.8
+            },
+            {
+              "paragraph": 68,
+              "time": 354.5
+            },
+            {
+              "paragraph": 69,
+              "time": 356.36
+            },
+            {
+              "paragraph": 70,
+              "time": 358.62
+            },
+            {
+              "paragraph": 71,
+              "time": 360.16
+            },
+            {
+              "paragraph": 72,
+              "time": 362.9
+            },
+            {
+              "paragraph": 73,
+              "time": 365.56
+            },
+            {
+              "paragraph": 74,
+              "time": 368.86
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-13-nora.mp3",
+          "duration": 419.92,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.38
+            },
+            {
+              "paragraph": 2,
+              "time": 20.28
+            },
+            {
+              "paragraph": 3,
+              "time": 23.58
+            },
+            {
+              "paragraph": 4,
+              "time": 31.52
+            },
+            {
+              "paragraph": 5,
+              "time": 40.9
+            },
+            {
+              "paragraph": 6,
+              "time": 43.4
+            },
+            {
+              "paragraph": 7,
+              "time": 51.26
+            },
+            {
+              "paragraph": 8,
+              "time": 52.72
+            },
+            {
+              "paragraph": 9,
+              "time": 63.94
+            },
+            {
+              "paragraph": 10,
+              "time": 65.32
+            },
+            {
+              "paragraph": 11,
+              "time": 69.74
+            },
+            {
+              "paragraph": 12,
+              "time": 74.16
+            },
+            {
+              "paragraph": 13,
+              "time": 95.76
+            },
+            {
+              "paragraph": 14,
+              "time": 98.18
+            },
+            {
+              "paragraph": 15,
+              "time": 108.76
+            },
+            {
+              "paragraph": 16,
+              "time": 110.94
+            },
+            {
+              "paragraph": 17,
+              "time": 112.32
+            },
+            {
+              "paragraph": 18,
+              "time": 121.06
+            },
+            {
+              "paragraph": 19,
+              "time": 125.8
+            },
+            {
+              "paragraph": 20,
+              "time": 126.78
+            },
+            {
+              "paragraph": 21,
+              "time": 128.16
+            },
+            {
+              "paragraph": 22,
+              "time": 141.46
+            },
+            {
+              "paragraph": 23,
+              "time": 155.8
+            },
+            {
+              "paragraph": 24,
+              "time": 163.42
+            },
+            {
+              "paragraph": 25,
+              "time": 165.6
+            },
+            {
+              "paragraph": 26,
+              "time": 166.82
+            },
+            {
+              "paragraph": 27,
+              "time": 175.8
+            },
+            {
+              "paragraph": 28,
+              "time": 177.9
+            },
+            {
+              "paragraph": 29,
+              "time": 182.56
+            },
+            {
+              "paragraph": 30,
+              "time": 184.18
+            },
+            {
+              "paragraph": 31,
+              "time": 185.8
+            },
+            {
+              "paragraph": 32,
+              "time": 202.6
+            },
+            {
+              "paragraph": 33,
+              "time": 213.66
+            },
+            {
+              "paragraph": 34,
+              "time": 215.84
+            },
+            {
+              "paragraph": 35,
+              "time": 221.38
+            },
+            {
+              "paragraph": 36,
+              "time": 227.32
+            },
+            {
+              "paragraph": 37,
+              "time": 228.78
+            },
+            {
+              "paragraph": 38,
+              "time": 231.28
+            },
+            {
+              "paragraph": 39,
+              "time": 245.94
+            },
+            {
+              "paragraph": 40,
+              "time": 250.12
+            },
+            {
+              "paragraph": 41,
+              "time": 253.58
+            },
+            {
+              "paragraph": 42,
+              "time": 255.12
+            },
+            {
+              "paragraph": 43,
+              "time": 276.16
+            },
+            {
+              "paragraph": 44,
+              "time": 278.1
+            },
+            {
+              "paragraph": 45,
+              "time": 282.04
+            },
+            {
+              "paragraph": 46,
+              "time": 289.02
+            },
+            {
+              "paragraph": 47,
+              "time": 290.24
+            },
+            {
+              "paragraph": 48,
+              "time": 291.46
+            },
+            {
+              "paragraph": 49,
+              "time": 295.96
+            },
+            {
+              "paragraph": 50,
+              "time": 311.5
+            },
+            {
+              "paragraph": 51,
+              "time": 314.08
+            },
+            {
+              "paragraph": 52,
+              "time": 324.42
+            },
+            {
+              "paragraph": 53,
+              "time": 327.56
+            },
+            {
+              "paragraph": 54,
+              "time": 330.22
+            },
+            {
+              "paragraph": 55,
+              "time": 332.32
+            },
+            {
+              "paragraph": 56,
+              "time": 334.34
+            },
+            {
+              "paragraph": 57,
+              "time": 338.52
+            },
+            {
+              "paragraph": 58,
+              "time": 341.42
+            },
+            {
+              "paragraph": 59,
+              "time": 343.6
+            },
+            {
+              "paragraph": 60,
+              "time": 354.74
+            },
+            {
+              "paragraph": 61,
+              "time": 357
+            },
+            {
+              "paragraph": 62,
+              "time": 358.06
+            },
+            {
+              "paragraph": 63,
+              "time": 360.32
+            },
+            {
+              "paragraph": 64,
+              "time": 369.86
+            },
+            {
+              "paragraph": 65,
+              "time": 373.08
+            },
+            {
+              "paragraph": 66,
+              "time": 374.14
+            },
+            {
+              "paragraph": 67,
+              "time": 386.72
+            },
+            {
+              "paragraph": 68,
+              "time": 394.82
+            },
+            {
+              "paragraph": 69,
+              "time": 397.24
+            },
+            {
+              "paragraph": 70,
+              "time": 399.66
+            },
+            {
+              "paragraph": 71,
+              "time": 401.2
+            },
+            {
+              "paragraph": 72,
+              "time": 406.26
+            },
+            {
+              "paragraph": 73,
+              "time": 409.32
+            },
+            {
+              "paragraph": 74,
+              "time": 413.1
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-13-camille.mp3",
+          "duration": 368,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 4.74
+            },
+            {
+              "paragraph": 2,
+              "time": 18.44
+            },
+            {
+              "paragraph": 3,
+              "time": 21.58
+            },
+            {
+              "paragraph": 4,
+              "time": 27.12
+            },
+            {
+              "paragraph": 5,
+              "time": 34.66
+            },
+            {
+              "paragraph": 6,
+              "time": 36.6
+            },
+            {
+              "paragraph": 7,
+              "time": 42.78
+            },
+            {
+              "paragraph": 8,
+              "time": 44
+            },
+            {
+              "paragraph": 9,
+              "time": 55.06
+            },
+            {
+              "paragraph": 10,
+              "time": 56.6
+            },
+            {
+              "paragraph": 11,
+              "time": 60.38
+            },
+            {
+              "paragraph": 12,
+              "time": 63.68
+            },
+            {
+              "paragraph": 13,
+              "time": 82
+            },
+            {
+              "paragraph": 14,
+              "time": 83.86
+            },
+            {
+              "paragraph": 15,
+              "time": 94.28
+            },
+            {
+              "paragraph": 16,
+              "time": 96.54
+            },
+            {
+              "paragraph": 17,
+              "time": 97.84
+            },
+            {
+              "paragraph": 18,
+              "time": 105.06
+            },
+            {
+              "paragraph": 19,
+              "time": 109.56
+            },
+            {
+              "paragraph": 20,
+              "time": 110.54
+            },
+            {
+              "paragraph": 21,
+              "time": 111.84
+            },
+            {
+              "paragraph": 22,
+              "time": 123.06
+            },
+            {
+              "paragraph": 23,
+              "time": 134.68
+            },
+            {
+              "paragraph": 24,
+              "time": 140.62
+            },
+            {
+              "paragraph": 25,
+              "time": 142.64
+            },
+            {
+              "paragraph": 26,
+              "time": 143.94
+            },
+            {
+              "paragraph": 27,
+              "time": 152.68
+            },
+            {
+              "paragraph": 28,
+              "time": 154.7
+            },
+            {
+              "paragraph": 29,
+              "time": 158.48
+            },
+            {
+              "paragraph": 30,
+              "time": 159.78
+            },
+            {
+              "paragraph": 31,
+              "time": 161.32
+            },
+            {
+              "paragraph": 32,
+              "time": 176.68
+            },
+            {
+              "paragraph": 33,
+              "time": 186.78
+            },
+            {
+              "paragraph": 34,
+              "time": 189.2
+            },
+            {
+              "paragraph": 35,
+              "time": 192.9
+            },
+            {
+              "paragraph": 36,
+              "time": 198.36
+            },
+            {
+              "paragraph": 37,
+              "time": 199.66
+            },
+            {
+              "paragraph": 38,
+              "time": 201.76
+            },
+            {
+              "paragraph": 39,
+              "time": 214.1
+            },
+            {
+              "paragraph": 40,
+              "time": 217.72
+            },
+            {
+              "paragraph": 41,
+              "time": 220.94
+            },
+            {
+              "paragraph": 42,
+              "time": 222.56
+            },
+            {
+              "paragraph": 43,
+              "time": 238.88
+            },
+            {
+              "paragraph": 44,
+              "time": 240.42
+            },
+            {
+              "paragraph": 45,
+              "time": 243.48
+            },
+            {
+              "paragraph": 46,
+              "time": 249.9
+            },
+            {
+              "paragraph": 47,
+              "time": 251.04
+            },
+            {
+              "paragraph": 48,
+              "time": 252.26
+            },
+            {
+              "paragraph": 49,
+              "time": 256.6
+            },
+            {
+              "paragraph": 50,
+              "time": 272.7
+            },
+            {
+              "paragraph": 51,
+              "time": 274.96
+            },
+            {
+              "paragraph": 52,
+              "time": 283.06
+            },
+            {
+              "paragraph": 53,
+              "time": 285.72
+            },
+            {
+              "paragraph": 54,
+              "time": 287.98
+            },
+            {
+              "paragraph": 55,
+              "time": 290.32
+            },
+            {
+              "paragraph": 56,
+              "time": 292.42
+            },
+            {
+              "paragraph": 57,
+              "time": 295.96
+            },
+            {
+              "paragraph": 58,
+              "time": 298.46
+            },
+            {
+              "paragraph": 59,
+              "time": 300.4
+            },
+            {
+              "paragraph": 60,
+              "time": 310.66
+            },
+            {
+              "paragraph": 61,
+              "time": 312.68
+            },
+            {
+              "paragraph": 62,
+              "time": 313.66
+            },
+            {
+              "paragraph": 63,
+              "time": 315.36
+            },
+            {
+              "paragraph": 64,
+              "time": 324.42
+            },
+            {
+              "paragraph": 65,
+              "time": 327.24
+            },
+            {
+              "paragraph": 66,
+              "time": 328.22
+            },
+            {
+              "paragraph": 67,
+              "time": 339.68
+            },
+            {
+              "paragraph": 68,
+              "time": 346.98
+            },
+            {
+              "paragraph": 69,
+              "time": 348.84
+            },
+            {
+              "paragraph": 70,
+              "time": 351.1
+            },
+            {
+              "paragraph": 71,
+              "time": 352.64
+            },
+            {
+              "paragraph": 72,
+              "time": 355.38
+            },
+            {
+              "paragraph": 73,
+              "time": 358.44
+            },
+            {
+              "paragraph": 74,
+              "time": 361.74
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 14,
+      "title": "CHAPITRE XIII — LE TOMBEAU DU CHACAL",
+      "voices": {
+        "gabriel": {
+          "url": "ch-14-gabriel.mp3",
+          "duration": 507.68,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.78
+            },
+            {
+              "paragraph": 2,
+              "time": 15.72
+            },
+            {
+              "paragraph": 3,
+              "time": 40.34
+            },
+            {
+              "paragraph": 4,
+              "time": 43
+            },
+            {
+              "paragraph": 5,
+              "time": 47.74
+            },
+            {
+              "paragraph": 6,
+              "time": 59.12
+            },
+            {
+              "paragraph": 7,
+              "time": 60.5
+            },
+            {
+              "paragraph": 8,
+              "time": 64.68
+            },
+            {
+              "paragraph": 9,
+              "time": 70.06
+            },
+            {
+              "paragraph": 10,
+              "time": 85.66
+            },
+            {
+              "paragraph": 11,
+              "time": 89.12
+            },
+            {
+              "paragraph": 12,
+              "time": 91.22
+            },
+            {
+              "paragraph": 13,
+              "time": 94.92
+            },
+            {
+              "paragraph": 14,
+              "time": 113.32
+            },
+            {
+              "paragraph": 15,
+              "time": 117.66
+            },
+            {
+              "paragraph": 16,
+              "time": 129.2
+            },
+            {
+              "paragraph": 17,
+              "time": 131.06
+            },
+            {
+              "paragraph": 18,
+              "time": 132.84
+            },
+            {
+              "paragraph": 19,
+              "time": 144.22
+            },
+            {
+              "paragraph": 20,
+              "time": 167.9
+            },
+            {
+              "paragraph": 21,
+              "time": 170
+            },
+            {
+              "paragraph": 22,
+              "time": 175.78
+            },
+            {
+              "paragraph": 23,
+              "time": 177.4
+            },
+            {
+              "paragraph": 24,
+              "time": 196.68
+            },
+            {
+              "paragraph": 25,
+              "time": 200.54
+            },
+            {
+              "paragraph": 26,
+              "time": 203.6
+            },
+            {
+              "paragraph": 27,
+              "time": 209.22
+            },
+            {
+              "paragraph": 28,
+              "time": 210.92
+            },
+            {
+              "paragraph": 29,
+              "time": 212.7
+            },
+            {
+              "paragraph": 30,
+              "time": 218.4
+            },
+            {
+              "paragraph": 31,
+              "time": 224.5
+            },
+            {
+              "paragraph": 32,
+              "time": 226.28
+            },
+            {
+              "paragraph": 33,
+              "time": 228.06
+            },
+            {
+              "paragraph": 34,
+              "time": 240.16
+            },
+            {
+              "paragraph": 35,
+              "time": 241.7
+            },
+            {
+              "paragraph": 36,
+              "time": 246.92
+            },
+            {
+              "paragraph": 37,
+              "time": 248.94
+            },
+            {
+              "paragraph": 38,
+              "time": 251.12
+            },
+            {
+              "paragraph": 39,
+              "time": 256.26
+            },
+            {
+              "paragraph": 40,
+              "time": 260.44
+            },
+            {
+              "paragraph": 41,
+              "time": 261.98
+            },
+            {
+              "paragraph": 42,
+              "time": 265.76
+            },
+            {
+              "paragraph": 43,
+              "time": 268.66
+            },
+            {
+              "paragraph": 44,
+              "time": 274.36
+            },
+            {
+              "paragraph": 45,
+              "time": 277.74
+            },
+            {
+              "paragraph": 46,
+              "time": 279.44
+            },
+            {
+              "paragraph": 47,
+              "time": 282.82
+            },
+            {
+              "paragraph": 48,
+              "time": 288.44
+            },
+            {
+              "paragraph": 49,
+              "time": 295.1
+            },
+            {
+              "paragraph": 50,
+              "time": 307.04
+            },
+            {
+              "paragraph": 51,
+              "time": 309.14
+            },
+            {
+              "paragraph": 52,
+              "time": 312.2
+            },
+            {
+              "paragraph": 53,
+              "time": 314.22
+            },
+            {
+              "paragraph": 54,
+              "time": 332.7
+            },
+            {
+              "paragraph": 55,
+              "time": 335.84
+            },
+            {
+              "paragraph": 56,
+              "time": 338.34
+            },
+            {
+              "paragraph": 57,
+              "time": 340.44
+            },
+            {
+              "paragraph": 58,
+              "time": 344.3
+            },
+            {
+              "paragraph": 59,
+              "time": 348.16
+            },
+            {
+              "paragraph": 60,
+              "time": 350.58
+            },
+            {
+              "paragraph": 61,
+              "time": 355.32
+            },
+            {
+              "paragraph": 62,
+              "time": 359.18
+            },
+            {
+              "paragraph": 63,
+              "time": 365.6
+            },
+            {
+              "paragraph": 64,
+              "time": 388.22
+            },
+            {
+              "paragraph": 65,
+              "time": 392.4
+            },
+            {
+              "paragraph": 66,
+              "time": 396.1
+            },
+            {
+              "paragraph": 67,
+              "time": 399.88
+            },
+            {
+              "paragraph": 68,
+              "time": 405.1
+            },
+            {
+              "paragraph": 69,
+              "time": 410.08
+            },
+            {
+              "paragraph": 70,
+              "time": 429.76
+            },
+            {
+              "paragraph": 71,
+              "time": 431.78
+            },
+            {
+              "paragraph": 72,
+              "time": 440.44
+            },
+            {
+              "paragraph": 73,
+              "time": 442.7
+            },
+            {
+              "paragraph": 74,
+              "time": 450.32
+            },
+            {
+              "paragraph": 75,
+              "time": 463.62
+            },
+            {
+              "paragraph": 76,
+              "time": 465.8
+            },
+            {
+              "paragraph": 77,
+              "time": 470.46
+            },
+            {
+              "paragraph": 78,
+              "time": 472.72
+            },
+            {
+              "paragraph": 79,
+              "time": 476.1
+            },
+            {
+              "paragraph": 80,
+              "time": 477.96
+            },
+            {
+              "paragraph": 81,
+              "time": 482.94
+            },
+            {
+              "paragraph": 82,
+              "time": 484.96
+            },
+            {
+              "paragraph": 83,
+              "time": 491.7
+            },
+            {
+              "paragraph": 84,
+              "time": 502.28
+            },
+            {
+              "paragraph": 85,
+              "time": 505.98
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-14-nora.mp3",
+          "duration": 565.84,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 6.5
+            },
+            {
+              "paragraph": 2,
+              "time": 17.8
+            },
+            {
+              "paragraph": 3,
+              "time": 44.42
+            },
+            {
+              "paragraph": 4,
+              "time": 47.4
+            },
+            {
+              "paragraph": 5,
+              "time": 53.26
+            },
+            {
+              "paragraph": 6,
+              "time": 64.96
+            },
+            {
+              "paragraph": 7,
+              "time": 66.42
+            },
+            {
+              "paragraph": 8,
+              "time": 70.28
+            },
+            {
+              "paragraph": 9,
+              "time": 75.58
+            },
+            {
+              "paragraph": 10,
+              "time": 91.66
+            },
+            {
+              "paragraph": 11,
+              "time": 94.96
+            },
+            {
+              "paragraph": 12,
+              "time": 97.46
+            },
+            {
+              "paragraph": 13,
+              "time": 101.72
+            },
+            {
+              "paragraph": 14,
+              "time": 121.48
+            },
+            {
+              "paragraph": 15,
+              "time": 127.1
+            },
+            {
+              "paragraph": 16,
+              "time": 138.24
+            },
+            {
+              "paragraph": 17,
+              "time": 139.86
+            },
+            {
+              "paragraph": 18,
+              "time": 142.6
+            },
+            {
+              "paragraph": 19,
+              "time": 157.1
+            },
+            {
+              "paragraph": 20,
+              "time": 181.9
+            },
+            {
+              "paragraph": 21,
+              "time": 184.24
+            },
+            {
+              "paragraph": 22,
+              "time": 190.98
+            },
+            {
+              "paragraph": 23,
+              "time": 192.6
+            },
+            {
+              "paragraph": 24,
+              "time": 212.28
+            },
+            {
+              "paragraph": 25,
+              "time": 215.58
+            },
+            {
+              "paragraph": 26,
+              "time": 219.6
+            },
+            {
+              "paragraph": 27,
+              "time": 226.82
+            },
+            {
+              "paragraph": 28,
+              "time": 228.84
+            },
+            {
+              "paragraph": 29,
+              "time": 231.26
+            },
+            {
+              "paragraph": 30,
+              "time": 237.52
+            },
+            {
+              "paragraph": 31,
+              "time": 243.62
+            },
+            {
+              "paragraph": 32,
+              "time": 245.48
+            },
+            {
+              "paragraph": 33,
+              "time": 247.5
+            },
+            {
+              "paragraph": 34,
+              "time": 260.96
+            },
+            {
+              "paragraph": 35,
+              "time": 262.5
+            },
+            {
+              "paragraph": 36,
+              "time": 268.2
+            },
+            {
+              "paragraph": 37,
+              "time": 271.1
+            },
+            {
+              "paragraph": 38,
+              "time": 273.36
+            },
+            {
+              "paragraph": 39,
+              "time": 279.62
+            },
+            {
+              "paragraph": 40,
+              "time": 283.72
+            },
+            {
+              "paragraph": 41,
+              "time": 285.66
+            },
+            {
+              "paragraph": 42,
+              "time": 289.84
+            },
+            {
+              "paragraph": 43,
+              "time": 293.22
+            },
+            {
+              "paragraph": 44,
+              "time": 298.92
+            },
+            {
+              "paragraph": 45,
+              "time": 303.74
+            },
+            {
+              "paragraph": 46,
+              "time": 305.44
+            },
+            {
+              "paragraph": 47,
+              "time": 308.98
+            },
+            {
+              "paragraph": 48,
+              "time": 316.28
+            },
+            {
+              "paragraph": 49,
+              "time": 323.34
+            },
+            {
+              "paragraph": 50,
+              "time": 338.48
+            },
+            {
+              "paragraph": 51,
+              "time": 341.3
+            },
+            {
+              "paragraph": 52,
+              "time": 344.28
+            },
+            {
+              "paragraph": 53,
+              "time": 346.22
+            },
+            {
+              "paragraph": 54,
+              "time": 364.7
+            },
+            {
+              "paragraph": 55,
+              "time": 368.4
+            },
+            {
+              "paragraph": 56,
+              "time": 371.3
+            },
+            {
+              "paragraph": 57,
+              "time": 374.12
+            },
+            {
+              "paragraph": 58,
+              "time": 379.18
+            },
+            {
+              "paragraph": 59,
+              "time": 384
+            },
+            {
+              "paragraph": 60,
+              "time": 386.9
+            },
+            {
+              "paragraph": 61,
+              "time": 391.88
+            },
+            {
+              "paragraph": 62,
+              "time": 396.7
+            },
+            {
+              "paragraph": 63,
+              "time": 403.76
+            },
+            {
+              "paragraph": 64,
+              "time": 429.1
+            },
+            {
+              "paragraph": 65,
+              "time": 435.2
+            },
+            {
+              "paragraph": 66,
+              "time": 440.26
+            },
+            {
+              "paragraph": 67,
+              "time": 444.52
+            },
+            {
+              "paragraph": 68,
+              "time": 449.82
+            },
+            {
+              "paragraph": 69,
+              "time": 455.68
+            },
+            {
+              "paragraph": 70,
+              "time": 476.08
+            },
+            {
+              "paragraph": 71,
+              "time": 478.58
+            },
+            {
+              "paragraph": 72,
+              "time": 489.72
+            },
+            {
+              "paragraph": 73,
+              "time": 492.86
+            },
+            {
+              "paragraph": 74,
+              "time": 502.08
+            },
+            {
+              "paragraph": 75,
+              "time": 516.26
+            },
+            {
+              "paragraph": 76,
+              "time": 518.6
+            },
+            {
+              "paragraph": 77,
+              "time": 523.34
+            },
+            {
+              "paragraph": 78,
+              "time": 526.48
+            },
+            {
+              "paragraph": 79,
+              "time": 530.26
+            },
+            {
+              "paragraph": 80,
+              "time": 532.52
+            },
+            {
+              "paragraph": 81,
+              "time": 538.38
+            },
+            {
+              "paragraph": 82,
+              "time": 541.04
+            },
+            {
+              "paragraph": 83,
+              "time": 548.02
+            },
+            {
+              "paragraph": 84,
+              "time": 559.32
+            },
+            {
+              "paragraph": 85,
+              "time": 563.42
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-14-camille.mp3",
+          "duration": 493.36,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.86
+            },
+            {
+              "paragraph": 2,
+              "time": 14.92
+            },
+            {
+              "paragraph": 3,
+              "time": 40.02
+            },
+            {
+              "paragraph": 4,
+              "time": 42.52
+            },
+            {
+              "paragraph": 5,
+              "time": 46.86
+            },
+            {
+              "paragraph": 6,
+              "time": 57.92
+            },
+            {
+              "paragraph": 7,
+              "time": 59.38
+            },
+            {
+              "paragraph": 8,
+              "time": 63
+            },
+            {
+              "paragraph": 9,
+              "time": 68.22
+            },
+            {
+              "paragraph": 10,
+              "time": 83.26
+            },
+            {
+              "paragraph": 11,
+              "time": 86.32
+            },
+            {
+              "paragraph": 12,
+              "time": 88.34
+            },
+            {
+              "paragraph": 13,
+              "time": 91.88
+            },
+            {
+              "paragraph": 14,
+              "time": 108.68
+            },
+            {
+              "paragraph": 15,
+              "time": 112.86
+            },
+            {
+              "paragraph": 16,
+              "time": 124.4
+            },
+            {
+              "paragraph": 17,
+              "time": 125.94
+            },
+            {
+              "paragraph": 18,
+              "time": 127.56
+            },
+            {
+              "paragraph": 19,
+              "time": 139.82
+            },
+            {
+              "paragraph": 20,
+              "time": 161.42
+            },
+            {
+              "paragraph": 21,
+              "time": 163.52
+            },
+            {
+              "paragraph": 22,
+              "time": 168.82
+            },
+            {
+              "paragraph": 23,
+              "time": 170.44
+            },
+            {
+              "paragraph": 24,
+              "time": 189.48
+            },
+            {
+              "paragraph": 25,
+              "time": 192.54
+            },
+            {
+              "paragraph": 26,
+              "time": 196.24
+            },
+            {
+              "paragraph": 27,
+              "time": 202.9
+            },
+            {
+              "paragraph": 28,
+              "time": 204.6
+            },
+            {
+              "paragraph": 29,
+              "time": 206.38
+            },
+            {
+              "paragraph": 30,
+              "time": 212.08
+            },
+            {
+              "paragraph": 31,
+              "time": 217.62
+            },
+            {
+              "paragraph": 32,
+              "time": 219.4
+            },
+            {
+              "paragraph": 33,
+              "time": 221.26
+            },
+            {
+              "paragraph": 34,
+              "time": 233.52
+            },
+            {
+              "paragraph": 35,
+              "time": 234.98
+            },
+            {
+              "paragraph": 36,
+              "time": 239.24
+            },
+            {
+              "paragraph": 37,
+              "time": 241.26
+            },
+            {
+              "paragraph": 38,
+              "time": 243.44
+            },
+            {
+              "paragraph": 39,
+              "time": 248.82
+            },
+            {
+              "paragraph": 40,
+              "time": 252.12
+            },
+            {
+              "paragraph": 41,
+              "time": 253.66
+            },
+            {
+              "paragraph": 42,
+              "time": 257.2
+            },
+            {
+              "paragraph": 43,
+              "time": 259.94
+            },
+            {
+              "paragraph": 44,
+              "time": 264.44
+            },
+            {
+              "paragraph": 45,
+              "time": 267.9
+            },
+            {
+              "paragraph": 46,
+              "time": 269.44
+            },
+            {
+              "paragraph": 47,
+              "time": 273.14
+            },
+            {
+              "paragraph": 48,
+              "time": 278.12
+            },
+            {
+              "paragraph": 49,
+              "time": 285.34
+            },
+            {
+              "paragraph": 50,
+              "time": 299.2
+            },
+            {
+              "paragraph": 51,
+              "time": 301.22
+            },
+            {
+              "paragraph": 52,
+              "time": 303.64
+            },
+            {
+              "paragraph": 53,
+              "time": 305.66
+            },
+            {
+              "paragraph": 54,
+              "time": 322.54
+            },
+            {
+              "paragraph": 55,
+              "time": 325.92
+            },
+            {
+              "paragraph": 56,
+              "time": 328.74
+            },
+            {
+              "paragraph": 57,
+              "time": 331.24
+            },
+            {
+              "paragraph": 58,
+              "time": 335.18
+            },
+            {
+              "paragraph": 59,
+              "time": 339.12
+            },
+            {
+              "paragraph": 60,
+              "time": 341.78
+            },
+            {
+              "paragraph": 61,
+              "time": 345.72
+            },
+            {
+              "paragraph": 62,
+              "time": 350.06
+            },
+            {
+              "paragraph": 63,
+              "time": 355.76
+            },
+            {
+              "paragraph": 64,
+              "time": 376.86
+            },
+            {
+              "paragraph": 65,
+              "time": 380.88
+            },
+            {
+              "paragraph": 66,
+              "time": 384.58
+            },
+            {
+              "paragraph": 67,
+              "time": 387.96
+            },
+            {
+              "paragraph": 68,
+              "time": 392.94
+            },
+            {
+              "paragraph": 69,
+              "time": 396.88
+            },
+            {
+              "paragraph": 70,
+              "time": 415.44
+            },
+            {
+              "paragraph": 71,
+              "time": 417.46
+            },
+            {
+              "paragraph": 72,
+              "time": 426.6
+            },
+            {
+              "paragraph": 73,
+              "time": 428.94
+            },
+            {
+              "paragraph": 74,
+              "time": 436.88
+            },
+            {
+              "paragraph": 75,
+              "time": 449.7
+            },
+            {
+              "paragraph": 76,
+              "time": 452.04
+            },
+            {
+              "paragraph": 77,
+              "time": 456.22
+            },
+            {
+              "paragraph": 78,
+              "time": 458.56
+            },
+            {
+              "paragraph": 79,
+              "time": 461.94
+            },
+            {
+              "paragraph": 80,
+              "time": 463.64
+            },
+            {
+              "paragraph": 81,
+              "time": 469.02
+            },
+            {
+              "paragraph": 82,
+              "time": 471.04
+            },
+            {
+              "paragraph": 83,
+              "time": 477.86
+            },
+            {
+              "paragraph": 84,
+              "time": 487.88
+            },
+            {
+              "paragraph": 85,
+              "time": 491.58
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 15,
+      "title": "CHAPITRE XIV — LA LISTE",
+      "voices": {
+        "gabriel": {
+          "url": "ch-15-gabriel.mp3",
+          "duration": 446.7,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 2.66
+            },
+            {
+              "paragraph": 2,
+              "time": 17.3
+            },
+            {
+              "paragraph": 3,
+              "time": 25.16
+            },
+            {
+              "paragraph": 4,
+              "time": 27.74
+            },
+            {
+              "paragraph": 5,
+              "time": 37.12
+            },
+            {
+              "paragraph": 6,
+              "time": 49.46
+            },
+            {
+              "paragraph": 7,
+              "time": 51.48
+            },
+            {
+              "paragraph": 8,
+              "time": 53.1
+            },
+            {
+              "paragraph": 9,
+              "time": 60.16
+            },
+            {
+              "paragraph": 10,
+              "time": 63.78
+            },
+            {
+              "paragraph": 11,
+              "time": 78.98
+            },
+            {
+              "paragraph": 12,
+              "time": 84.36
+            },
+            {
+              "paragraph": 13,
+              "time": 93.1
+            },
+            {
+              "paragraph": 14,
+              "time": 95.2
+            },
+            {
+              "paragraph": 15,
+              "time": 98.98
+            },
+            {
+              "paragraph": 16,
+              "time": 110.12
+            },
+            {
+              "paragraph": 17,
+              "time": 112.22
+            },
+            {
+              "paragraph": 18,
+              "time": 113.52
+            },
+            {
+              "paragraph": 19,
+              "time": 115.3
+            },
+            {
+              "paragraph": 20,
+              "time": 116.68
+            },
+            {
+              "paragraph": 21,
+              "time": 121.18
+            },
+            {
+              "paragraph": 22,
+              "time": 137.26
+            },
+            {
+              "paragraph": 23,
+              "time": 139.76
+            },
+            {
+              "paragraph": 24,
+              "time": 141.62
+            },
+            {
+              "paragraph": 25,
+              "time": 143.64
+            },
+            {
+              "paragraph": 26,
+              "time": 145.02
+            },
+            {
+              "paragraph": 27,
+              "time": 157.52
+            },
+            {
+              "paragraph": 28,
+              "time": 159.38
+            },
+            {
+              "paragraph": 29,
+              "time": 161.8
+            },
+            {
+              "paragraph": 30,
+              "time": 163.42
+            },
+            {
+              "paragraph": 31,
+              "time": 165.52
+            },
+            {
+              "paragraph": 32,
+              "time": 168.9
+            },
+            {
+              "paragraph": 33,
+              "time": 177.4
+            },
+            {
+              "paragraph": 34,
+              "time": 180.14
+            },
+            {
+              "paragraph": 35,
+              "time": 182.08
+            },
+            {
+              "paragraph": 36,
+              "time": 187.94
+            },
+            {
+              "paragraph": 37,
+              "time": 189.24
+            },
+            {
+              "paragraph": 38,
+              "time": 200.86
+            },
+            {
+              "paragraph": 39,
+              "time": 206.4
+            },
+            {
+              "paragraph": 40,
+              "time": 211.06
+            },
+            {
+              "paragraph": 41,
+              "time": 213.56
+            },
+            {
+              "paragraph": 42,
+              "time": 214.7
+            },
+            {
+              "paragraph": 43,
+              "time": 216
+            },
+            {
+              "paragraph": 44,
+              "time": 219.38
+            },
+            {
+              "paragraph": 45,
+              "time": 221.24
+            },
+            {
+              "paragraph": 46,
+              "time": 226.94
+            },
+            {
+              "paragraph": 47,
+              "time": 236.96
+            },
+            {
+              "paragraph": 48,
+              "time": 241.54
+            },
+            {
+              "paragraph": 49,
+              "time": 260.26
+            },
+            {
+              "paragraph": 50,
+              "time": 282.26
+            },
+            {
+              "paragraph": 51,
+              "time": 284.92
+            },
+            {
+              "paragraph": 52,
+              "time": 286.86
+            },
+            {
+              "paragraph": 53,
+              "time": 295.36
+            },
+            {
+              "paragraph": 54,
+              "time": 304.42
+            },
+            {
+              "paragraph": 55,
+              "time": 308.76
+            },
+            {
+              "paragraph": 56,
+              "time": 319.74
+            },
+            {
+              "paragraph": 57,
+              "time": 324.32
+            },
+            {
+              "paragraph": 58,
+              "time": 326.34
+            },
+            {
+              "paragraph": 59,
+              "time": 335.16
+            },
+            {
+              "paragraph": 60,
+              "time": 348.46
+            },
+            {
+              "paragraph": 61,
+              "time": 354.96
+            },
+            {
+              "paragraph": 62,
+              "time": 357.14
+            },
+            {
+              "paragraph": 63,
+              "time": 359.72
+            },
+            {
+              "paragraph": 64,
+              "time": 374.76
+            },
+            {
+              "paragraph": 65,
+              "time": 376.3
+            },
+            {
+              "paragraph": 66,
+              "time": 378.08
+            },
+            {
+              "paragraph": 67,
+              "time": 380.74
+            },
+            {
+              "paragraph": 68,
+              "time": 382.92
+            },
+            {
+              "paragraph": 69,
+              "time": 384.62
+            },
+            {
+              "paragraph": 70,
+              "time": 403.18
+            },
+            {
+              "paragraph": 71,
+              "time": 404.8
+            },
+            {
+              "paragraph": 72,
+              "time": 406.74
+            },
+            {
+              "paragraph": 73,
+              "time": 412.36
+            },
+            {
+              "paragraph": 74,
+              "time": 413.9
+            },
+            {
+              "paragraph": 75,
+              "time": 422.48
+            },
+            {
+              "paragraph": 76,
+              "time": 424.34
+            },
+            {
+              "paragraph": 77,
+              "time": 434.04
+            },
+            {
+              "paragraph": 78,
+              "time": 435.18
+            },
+            {
+              "paragraph": 79,
+              "time": 436.48
+            },
+            {
+              "paragraph": 80,
+              "time": 440.26
+            },
+            {
+              "paragraph": 81,
+              "time": 444.12
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-15-nora.mp3",
+          "duration": 477.9,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 3.38
+            },
+            {
+              "paragraph": 2,
+              "time": 21.14
+            },
+            {
+              "paragraph": 3,
+              "time": 29.16
+            },
+            {
+              "paragraph": 4,
+              "time": 32.06
+            },
+            {
+              "paragraph": 5,
+              "time": 41.84
+            },
+            {
+              "paragraph": 6,
+              "time": 54.98
+            },
+            {
+              "paragraph": 7,
+              "time": 57.32
+            },
+            {
+              "paragraph": 8,
+              "time": 59.18
+            },
+            {
+              "paragraph": 9,
+              "time": 67.04
+            },
+            {
+              "paragraph": 10,
+              "time": 71.54
+            },
+            {
+              "paragraph": 11,
+              "time": 87.94
+            },
+            {
+              "paragraph": 12,
+              "time": 93.72
+            },
+            {
+              "paragraph": 13,
+              "time": 101.98
+            },
+            {
+              "paragraph": 14,
+              "time": 104.32
+            },
+            {
+              "paragraph": 15,
+              "time": 107.94
+            },
+            {
+              "paragraph": 16,
+              "time": 120.04
+            },
+            {
+              "paragraph": 17,
+              "time": 122.54
+            },
+            {
+              "paragraph": 18,
+              "time": 124.08
+            },
+            {
+              "paragraph": 19,
+              "time": 125.94
+            },
+            {
+              "paragraph": 20,
+              "time": 127.56
+            },
+            {
+              "paragraph": 21,
+              "time": 132.14
+            },
+            {
+              "paragraph": 22,
+              "time": 149.18
+            },
+            {
+              "paragraph": 23,
+              "time": 151.6
+            },
+            {
+              "paragraph": 24,
+              "time": 153.46
+            },
+            {
+              "paragraph": 25,
+              "time": 155.96
+            },
+            {
+              "paragraph": 26,
+              "time": 157.34
+            },
+            {
+              "paragraph": 27,
+              "time": 168.72
+            },
+            {
+              "paragraph": 28,
+              "time": 171.46
+            },
+            {
+              "paragraph": 29,
+              "time": 174.12
+            },
+            {
+              "paragraph": 30,
+              "time": 175.74
+            },
+            {
+              "paragraph": 31,
+              "time": 178.32
+            },
+            {
+              "paragraph": 32,
+              "time": 181.38
+            },
+            {
+              "paragraph": 33,
+              "time": 190.28
+            },
+            {
+              "paragraph": 34,
+              "time": 193.42
+            },
+            {
+              "paragraph": 35,
+              "time": 195.44
+            },
+            {
+              "paragraph": 36,
+              "time": 201.46
+            },
+            {
+              "paragraph": 37,
+              "time": 203.4
+            },
+            {
+              "paragraph": 38,
+              "time": 215.9
+            },
+            {
+              "paragraph": 39,
+              "time": 221.84
+            },
+            {
+              "paragraph": 40,
+              "time": 226.26
+            },
+            {
+              "paragraph": 41,
+              "time": 229.24
+            },
+            {
+              "paragraph": 42,
+              "time": 230.3
+            },
+            {
+              "paragraph": 43,
+              "time": 231.68
+            },
+            {
+              "paragraph": 44,
+              "time": 234.9
+            },
+            {
+              "paragraph": 45,
+              "time": 237.4
+            },
+            {
+              "paragraph": 46,
+              "time": 243.26
+            },
+            {
+              "paragraph": 47,
+              "time": 254.48
+            },
+            {
+              "paragraph": 48,
+              "time": 260.18
+            },
+            {
+              "paragraph": 49,
+              "time": 282.1
+            },
+            {
+              "paragraph": 50,
+              "time": 304.1
+            },
+            {
+              "paragraph": 51,
+              "time": 306.44
+            },
+            {
+              "paragraph": 52,
+              "time": 308.22
+            },
+            {
+              "paragraph": 53,
+              "time": 316.96
+            },
+            {
+              "paragraph": 54,
+              "time": 327.38
+            },
+            {
+              "paragraph": 55,
+              "time": 333
+            },
+            {
+              "paragraph": 56,
+              "time": 344.14
+            },
+            {
+              "paragraph": 57,
+              "time": 349.6
+            },
+            {
+              "paragraph": 58,
+              "time": 351.7
+            },
+            {
+              "paragraph": 59,
+              "time": 361.08
+            },
+            {
+              "paragraph": 60,
+              "time": 373.98
+            },
+            {
+              "paragraph": 61,
+              "time": 381.44
+            },
+            {
+              "paragraph": 62,
+              "time": 383.7
+            },
+            {
+              "paragraph": 63,
+              "time": 387.4
+            },
+            {
+              "paragraph": 64,
+              "time": 402.76
+            },
+            {
+              "paragraph": 65,
+              "time": 404.3
+            },
+            {
+              "paragraph": 66,
+              "time": 405.84
+            },
+            {
+              "paragraph": 67,
+              "time": 408.66
+            },
+            {
+              "paragraph": 68,
+              "time": 410.92
+            },
+            {
+              "paragraph": 69,
+              "time": 412.78
+            },
+            {
+              "paragraph": 70,
+              "time": 429.02
+            },
+            {
+              "paragraph": 71,
+              "time": 430.72
+            },
+            {
+              "paragraph": 72,
+              "time": 432.98
+            },
+            {
+              "paragraph": 73,
+              "time": 438.68
+            },
+            {
+              "paragraph": 74,
+              "time": 440.38
+            },
+            {
+              "paragraph": 75,
+              "time": 450
+            },
+            {
+              "paragraph": 76,
+              "time": 452.58
+            },
+            {
+              "paragraph": 77,
+              "time": 463.24
+            },
+            {
+              "paragraph": 78,
+              "time": 464.38
+            },
+            {
+              "paragraph": 79,
+              "time": 465.6
+            },
+            {
+              "paragraph": 80,
+              "time": 470.34
+            },
+            {
+              "paragraph": 81,
+              "time": 474.2
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-15-camille.mp3",
+          "duration": 428.62,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 2.66
+            },
+            {
+              "paragraph": 2,
+              "time": 17.62
+            },
+            {
+              "paragraph": 3,
+              "time": 25.24
+            },
+            {
+              "paragraph": 4,
+              "time": 27.58
+            },
+            {
+              "paragraph": 5,
+              "time": 35.92
+            },
+            {
+              "paragraph": 6,
+              "time": 48.42
+            },
+            {
+              "paragraph": 7,
+              "time": 50.68
+            },
+            {
+              "paragraph": 8,
+              "time": 52.3
+            },
+            {
+              "paragraph": 9,
+              "time": 58.96
+            },
+            {
+              "paragraph": 10,
+              "time": 62.42
+            },
+            {
+              "paragraph": 11,
+              "time": 78.1
+            },
+            {
+              "paragraph": 12,
+              "time": 83.48
+            },
+            {
+              "paragraph": 13,
+              "time": 92.22
+            },
+            {
+              "paragraph": 14,
+              "time": 94.4
+            },
+            {
+              "paragraph": 15,
+              "time": 97.62
+            },
+            {
+              "paragraph": 16,
+              "time": 108.04
+            },
+            {
+              "paragraph": 17,
+              "time": 110.14
+            },
+            {
+              "paragraph": 18,
+              "time": 111.36
+            },
+            {
+              "paragraph": 19,
+              "time": 113.14
+            },
+            {
+              "paragraph": 20,
+              "time": 114.76
+            },
+            {
+              "paragraph": 21,
+              "time": 118.94
+            },
+            {
+              "paragraph": 22,
+              "time": 134.22
+            },
+            {
+              "paragraph": 23,
+              "time": 136.56
+            },
+            {
+              "paragraph": 24,
+              "time": 138.9
+            },
+            {
+              "paragraph": 25,
+              "time": 141.24
+            },
+            {
+              "paragraph": 26,
+              "time": 142.54
+            },
+            {
+              "paragraph": 27,
+              "time": 155.12
+            },
+            {
+              "paragraph": 28,
+              "time": 157.14
+            },
+            {
+              "paragraph": 29,
+              "time": 159.32
+            },
+            {
+              "paragraph": 30,
+              "time": 160.86
+            },
+            {
+              "paragraph": 31,
+              "time": 163.04
+            },
+            {
+              "paragraph": 32,
+              "time": 165.86
+            },
+            {
+              "paragraph": 33,
+              "time": 173.8
+            },
+            {
+              "paragraph": 34,
+              "time": 176.22
+            },
+            {
+              "paragraph": 35,
+              "time": 178.08
+            },
+            {
+              "paragraph": 36,
+              "time": 183.14
+            },
+            {
+              "paragraph": 37,
+              "time": 184.36
+            },
+            {
+              "paragraph": 38,
+              "time": 195.58
+            },
+            {
+              "paragraph": 39,
+              "time": 201.6
+            },
+            {
+              "paragraph": 40,
+              "time": 206.02
+            },
+            {
+              "paragraph": 41,
+              "time": 208.68
+            },
+            {
+              "paragraph": 42,
+              "time": 209.66
+            },
+            {
+              "paragraph": 43,
+              "time": 210.72
+            },
+            {
+              "paragraph": 44,
+              "time": 213.78
+            },
+            {
+              "paragraph": 45,
+              "time": 215.64
+            },
+            {
+              "paragraph": 46,
+              "time": 220.46
+            },
+            {
+              "paragraph": 47,
+              "time": 230.72
+            },
+            {
+              "paragraph": 48,
+              "time": 235.06
+            },
+            {
+              "paragraph": 49,
+              "time": 252.82
+            },
+            {
+              "paragraph": 50,
+              "time": 272.58
+            },
+            {
+              "paragraph": 51,
+              "time": 274.76
+            },
+            {
+              "paragraph": 52,
+              "time": 276.62
+            },
+            {
+              "paragraph": 53,
+              "time": 284
+            },
+            {
+              "paragraph": 54,
+              "time": 293.46
+            },
+            {
+              "paragraph": 55,
+              "time": 298.44
+            },
+            {
+              "paragraph": 56,
+              "time": 308.62
+            },
+            {
+              "paragraph": 57,
+              "time": 312.48
+            },
+            {
+              "paragraph": 58,
+              "time": 314.66
+            },
+            {
+              "paragraph": 59,
+              "time": 322.92
+            },
+            {
+              "paragraph": 60,
+              "time": 336.46
+            },
+            {
+              "paragraph": 61,
+              "time": 342.8
+            },
+            {
+              "paragraph": 62,
+              "time": 345.22
+            },
+            {
+              "paragraph": 63,
+              "time": 347.64
+            },
+            {
+              "paragraph": 64,
+              "time": 361.72
+            },
+            {
+              "paragraph": 65,
+              "time": 363.26
+            },
+            {
+              "paragraph": 66,
+              "time": 364.8
+            },
+            {
+              "paragraph": 67,
+              "time": 367.14
+            },
+            {
+              "paragraph": 68,
+              "time": 369.4
+            },
+            {
+              "paragraph": 69,
+              "time": 371.58
+            },
+            {
+              "paragraph": 70,
+              "time": 387.82
+            },
+            {
+              "paragraph": 71,
+              "time": 389.76
+            },
+            {
+              "paragraph": 72,
+              "time": 391.78
+            },
+            {
+              "paragraph": 73,
+              "time": 397.64
+            },
+            {
+              "paragraph": 74,
+              "time": 399.02
+            },
+            {
+              "paragraph": 75,
+              "time": 407.68
+            },
+            {
+              "paragraph": 76,
+              "time": 409.46
+            },
+            {
+              "paragraph": 77,
+              "time": 418.2
+            },
+            {
+              "paragraph": 78,
+              "time": 419.26
+            },
+            {
+              "paragraph": 79,
+              "time": 420.48
+            },
+            {
+              "paragraph": 80,
+              "time": 423.3
+            },
+            {
+              "paragraph": 81,
+              "time": 426.36
+            }
+          ]
+        }
+      }
+    },
+    {
+      "section": 16,
+      "title": "CHAPITRE XV — DEVANT MAÂT",
+      "voices": {
+        "gabriel": {
+          "url": "ch-16-gabriel.mp3",
+          "duration": 422.24,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.46
+            },
+            {
+              "paragraph": 2,
+              "time": 32.1
+            },
+            {
+              "paragraph": 3,
+              "time": 36.52
+            },
+            {
+              "paragraph": 4,
+              "time": 38.46
+            },
+            {
+              "paragraph": 5,
+              "time": 41.92
+            },
+            {
+              "paragraph": 6,
+              "time": 47.14
+            },
+            {
+              "paragraph": 7,
+              "time": 51.32
+            },
+            {
+              "paragraph": 8,
+              "time": 55.26
+            },
+            {
+              "paragraph": 9,
+              "time": 57.76
+            },
+            {
+              "paragraph": 10,
+              "time": 60.18
+            },
+            {
+              "paragraph": 11,
+              "time": 64.92
+            },
+            {
+              "paragraph": 12,
+              "time": 68.14
+            },
+            {
+              "paragraph": 13,
+              "time": 89.1
+            },
+            {
+              "paragraph": 14,
+              "time": 95.68
+            },
+            {
+              "paragraph": 15,
+              "time": 105.46
+            },
+            {
+              "paragraph": 16,
+              "time": 107.64
+            },
+            {
+              "paragraph": 17,
+              "time": 109.66
+            },
+            {
+              "paragraph": 18,
+              "time": 111.6
+            },
+            {
+              "paragraph": 19,
+              "time": 113.3
+            },
+            {
+              "paragraph": 20,
+              "time": 137.94
+            },
+            {
+              "paragraph": 21,
+              "time": 140.68
+            },
+            {
+              "paragraph": 22,
+              "time": 148.86
+            },
+            {
+              "paragraph": 23,
+              "time": 154.16
+            },
+            {
+              "paragraph": 24,
+              "time": 172.08
+            },
+            {
+              "paragraph": 25,
+              "time": 175.3
+            },
+            {
+              "paragraph": 26,
+              "time": 188.12
+            },
+            {
+              "paragraph": 27,
+              "time": 189.74
+            },
+            {
+              "paragraph": 28,
+              "time": 195.2
+            },
+            {
+              "paragraph": 29,
+              "time": 200.42
+            },
+            {
+              "paragraph": 30,
+              "time": 203.56
+            },
+            {
+              "paragraph": 31,
+              "time": 206.14
+            },
+            {
+              "paragraph": 32,
+              "time": 207.2
+            },
+            {
+              "paragraph": 33,
+              "time": 210.58
+            },
+            {
+              "paragraph": 34,
+              "time": 211.64
+            },
+            {
+              "paragraph": 35,
+              "time": 212.94
+            },
+            {
+              "paragraph": 36,
+              "time": 215.52
+            },
+            {
+              "paragraph": 37,
+              "time": 220.1
+            },
+            {
+              "paragraph": 38,
+              "time": 221.48
+            },
+            {
+              "paragraph": 39,
+              "time": 226.06
+            },
+            {
+              "paragraph": 40,
+              "time": 233.76
+            },
+            {
+              "paragraph": 41,
+              "time": 241.62
+            },
+            {
+              "paragraph": 42,
+              "time": 253.64
+            },
+            {
+              "paragraph": 43,
+              "time": 257.74
+            },
+            {
+              "paragraph": 44,
+              "time": 262.4
+            },
+            {
+              "paragraph": 45,
+              "time": 264.66
+            },
+            {
+              "paragraph": 46,
+              "time": 266.44
+            },
+            {
+              "paragraph": 47,
+              "time": 283.32
+            },
+            {
+              "paragraph": 48,
+              "time": 285.66
+            },
+            {
+              "paragraph": 49,
+              "time": 296.24
+            },
+            {
+              "paragraph": 50,
+              "time": 298.66
+            },
+            {
+              "paragraph": 51,
+              "time": 300.52
+            },
+            {
+              "paragraph": 52,
+              "time": 311.42
+            },
+            {
+              "paragraph": 53,
+              "time": 316.88
+            },
+            {
+              "paragraph": 54,
+              "time": 319.54
+            },
+            {
+              "paragraph": 55,
+              "time": 330.2
+            },
+            {
+              "paragraph": 56,
+              "time": 333.42
+            },
+            {
+              "paragraph": 57,
+              "time": 334.4
+            },
+            {
+              "paragraph": 58,
+              "time": 336.02
+            },
+            {
+              "paragraph": 59,
+              "time": 337.08
+            },
+            {
+              "paragraph": 60,
+              "time": 338.7
+            },
+            {
+              "paragraph": 61,
+              "time": 340.08
+            },
+            {
+              "paragraph": 62,
+              "time": 346.5
+            },
+            {
+              "paragraph": 63,
+              "time": 349.32
+            },
+            {
+              "paragraph": 64,
+              "time": 353.66
+            },
+            {
+              "paragraph": 65,
+              "time": 355.76
+            },
+            {
+              "paragraph": 66,
+              "time": 361.54
+            },
+            {
+              "paragraph": 67,
+              "time": 381.3
+            },
+            {
+              "paragraph": 68,
+              "time": 385.24
+            },
+            {
+              "paragraph": 69,
+              "time": 387.74
+            },
+            {
+              "paragraph": 70,
+              "time": 392.96
+            },
+            {
+              "paragraph": 71,
+              "time": 408.74
+            },
+            {
+              "paragraph": 72,
+              "time": 410.6
+            },
+            {
+              "paragraph": 73,
+              "time": 419.74
+            }
+          ]
+        },
+        "nora": {
+          "url": "ch-16-nora.mp3",
+          "duration": 446,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 5.54
+            },
+            {
+              "paragraph": 2,
+              "time": 33.14
+            },
+            {
+              "paragraph": 3,
+              "time": 39
+            },
+            {
+              "paragraph": 4,
+              "time": 41.34
+            },
+            {
+              "paragraph": 5,
+              "time": 45.12
+            },
+            {
+              "paragraph": 6,
+              "time": 51.38
+            },
+            {
+              "paragraph": 7,
+              "time": 55.72
+            },
+            {
+              "paragraph": 8,
+              "time": 59.82
+            },
+            {
+              "paragraph": 9,
+              "time": 62.96
+            },
+            {
+              "paragraph": 10,
+              "time": 65.78
+            },
+            {
+              "paragraph": 11,
+              "time": 70.04
+            },
+            {
+              "paragraph": 12,
+              "time": 73.9
+            },
+            {
+              "paragraph": 13,
+              "time": 95.58
+            },
+            {
+              "paragraph": 14,
+              "time": 102
+            },
+            {
+              "paragraph": 15,
+              "time": 111.06
+            },
+            {
+              "paragraph": 16,
+              "time": 113.56
+            },
+            {
+              "paragraph": 17,
+              "time": 116.22
+            },
+            {
+              "paragraph": 18,
+              "time": 118.8
+            },
+            {
+              "paragraph": 19,
+              "time": 121.14
+            },
+            {
+              "paragraph": 20,
+              "time": 145.78
+            },
+            {
+              "paragraph": 21,
+              "time": 148.76
+            },
+            {
+              "paragraph": 22,
+              "time": 155.58
+            },
+            {
+              "paragraph": 23,
+              "time": 160.88
+            },
+            {
+              "paragraph": 24,
+              "time": 178.56
+            },
+            {
+              "paragraph": 25,
+              "time": 181.7
+            },
+            {
+              "paragraph": 26,
+              "time": 195.32
+            },
+            {
+              "paragraph": 27,
+              "time": 197.02
+            },
+            {
+              "paragraph": 28,
+              "time": 202.32
+            },
+            {
+              "paragraph": 29,
+              "time": 207.3
+            },
+            {
+              "paragraph": 30,
+              "time": 212.04
+            },
+            {
+              "paragraph": 31,
+              "time": 215.42
+            },
+            {
+              "paragraph": 32,
+              "time": 216.48
+            },
+            {
+              "paragraph": 33,
+              "time": 220.26
+            },
+            {
+              "paragraph": 34,
+              "time": 221.32
+            },
+            {
+              "paragraph": 35,
+              "time": 222.62
+            },
+            {
+              "paragraph": 36,
+              "time": 225.52
+            },
+            {
+              "paragraph": 37,
+              "time": 229.94
+            },
+            {
+              "paragraph": 38,
+              "time": 231.32
+            },
+            {
+              "paragraph": 39,
+              "time": 237.18
+            },
+            {
+              "paragraph": 40,
+              "time": 245.6
+            },
+            {
+              "paragraph": 41,
+              "time": 253.86
+            },
+            {
+              "paragraph": 42,
+              "time": 266.84
+            },
+            {
+              "paragraph": 43,
+              "time": 272.06
+            },
+            {
+              "paragraph": 44,
+              "time": 277.52
+            },
+            {
+              "paragraph": 45,
+              "time": 280.58
+            },
+            {
+              "paragraph": 46,
+              "time": 282.84
+            },
+            {
+              "paragraph": 47,
+              "time": 300.76
+            },
+            {
+              "paragraph": 48,
+              "time": 303.26
+            },
+            {
+              "paragraph": 49,
+              "time": 314.32
+            },
+            {
+              "paragraph": 50,
+              "time": 317.62
+            },
+            {
+              "paragraph": 51,
+              "time": 319.56
+            },
+            {
+              "paragraph": 52,
+              "time": 332.78
+            },
+            {
+              "paragraph": 53,
+              "time": 338
+            },
+            {
+              "paragraph": 54,
+              "time": 340.82
+            },
+            {
+              "paragraph": 55,
+              "time": 350.68
+            },
+            {
+              "paragraph": 56,
+              "time": 354.22
+            },
+            {
+              "paragraph": 57,
+              "time": 355.28
+            },
+            {
+              "paragraph": 58,
+              "time": 357.46
+            },
+            {
+              "paragraph": 59,
+              "time": 358.6
+            },
+            {
+              "paragraph": 60,
+              "time": 360.06
+            },
+            {
+              "paragraph": 61,
+              "time": 361.52
+            },
+            {
+              "paragraph": 62,
+              "time": 367.78
+            },
+            {
+              "paragraph": 63,
+              "time": 371.64
+            },
+            {
+              "paragraph": 64,
+              "time": 375.82
+            },
+            {
+              "paragraph": 65,
+              "time": 378
+            },
+            {
+              "paragraph": 66,
+              "time": 382.9
+            },
+            {
+              "paragraph": 67,
+              "time": 404.1
+            },
+            {
+              "paragraph": 68,
+              "time": 407.4
+            },
+            {
+              "paragraph": 69,
+              "time": 410.7
+            },
+            {
+              "paragraph": 70,
+              "time": 415.92
+            },
+            {
+              "paragraph": 71,
+              "time": 431.38
+            },
+            {
+              "paragraph": 72,
+              "time": 433.4
+            },
+            {
+              "paragraph": 73,
+              "time": 442.86
+            }
+          ]
+        },
+        "camille": {
+          "url": "ch-16-camille.mp3",
+          "duration": 389.92,
+          "cues": [
+            {
+              "paragraph": 0,
+              "time": 0
+            },
+            {
+              "paragraph": 1,
+              "time": 4.82
+            },
+            {
+              "paragraph": 2,
+              "time": 28.58
+            },
+            {
+              "paragraph": 3,
+              "time": 32.52
+            },
+            {
+              "paragraph": 4,
+              "time": 34.62
+            },
+            {
+              "paragraph": 5,
+              "time": 37.68
+            },
+            {
+              "paragraph": 6,
+              "time": 42.98
+            },
+            {
+              "paragraph": 7,
+              "time": 46.92
+            },
+            {
+              "paragraph": 8,
+              "time": 50.22
+            },
+            {
+              "paragraph": 9,
+              "time": 52.8
+            },
+            {
+              "paragraph": 10,
+              "time": 55.3
+            },
+            {
+              "paragraph": 11,
+              "time": 60.04
+            },
+            {
+              "paragraph": 12,
+              "time": 63.66
+            },
+            {
+              "paragraph": 13,
+              "time": 82.14
+            },
+            {
+              "paragraph": 14,
+              "time": 87.76
+            },
+            {
+              "paragraph": 15,
+              "time": 97.14
+            },
+            {
+              "paragraph": 16,
+              "time": 99.4
+            },
+            {
+              "paragraph": 17,
+              "time": 101.26
+            },
+            {
+              "paragraph": 18,
+              "time": 103.28
+            },
+            {
+              "paragraph": 19,
+              "time": 104.82
+            },
+            {
+              "paragraph": 20,
+              "time": 128.34
+            },
+            {
+              "paragraph": 21,
+              "time": 131.08
+            },
+            {
+              "paragraph": 22,
+              "time": 137.66
+            },
+            {
+              "paragraph": 23,
+              "time": 142.16
+            },
+            {
+              "paragraph": 24,
+              "time": 158.08
+            },
+            {
+              "paragraph": 25,
+              "time": 161.06
+            },
+            {
+              "paragraph": 26,
+              "time": 173.96
+            },
+            {
+              "paragraph": 27,
+              "time": 175.58
+            },
+            {
+              "paragraph": 28,
+              "time": 180.08
+            },
+            {
+              "paragraph": 29,
+              "time": 184.9
+            },
+            {
+              "paragraph": 30,
+              "time": 188.2
+            },
+            {
+              "paragraph": 31,
+              "time": 190.54
+            },
+            {
+              "paragraph": 32,
+              "time": 191.52
+            },
+            {
+              "paragraph": 33,
+              "time": 195.22
+            },
+            {
+              "paragraph": 34,
+              "time": 196.28
+            },
+            {
+              "paragraph": 35,
+              "time": 197.5
+            },
+            {
+              "paragraph": 36,
+              "time": 200.24
+            },
+            {
+              "paragraph": 37,
+              "time": 204.82
+            },
+            {
+              "paragraph": 38,
+              "time": 206.2
+            },
+            {
+              "paragraph": 39,
+              "time": 210.94
+            },
+            {
+              "paragraph": 40,
+              "time": 219.28
+            },
+            {
+              "paragraph": 41,
+              "time": 226.34
+            },
+            {
+              "paragraph": 42,
+              "time": 237.96
+            },
+            {
+              "paragraph": 43,
+              "time": 242.3
+            },
+            {
+              "paragraph": 44,
+              "time": 246.4
+            },
+            {
+              "paragraph": 45,
+              "time": 248.82
+            },
+            {
+              "paragraph": 46,
+              "time": 250.84
+            },
+            {
+              "paragraph": 47,
+              "time": 266.04
+            },
+            {
+              "paragraph": 48,
+              "time": 268.38
+            },
+            {
+              "paragraph": 49,
+              "time": 279.44
+            },
+            {
+              "paragraph": 50,
+              "time": 282.1
+            },
+            {
+              "paragraph": 51,
+              "time": 284.04
+            },
+            {
+              "paragraph": 52,
+              "time": 293.74
+            },
+            {
+              "paragraph": 53,
+              "time": 298.88
+            },
+            {
+              "paragraph": 54,
+              "time": 301.62
+            },
+            {
+              "paragraph": 55,
+              "time": 310.44
+            },
+            {
+              "paragraph": 56,
+              "time": 313.5
+            },
+            {
+              "paragraph": 57,
+              "time": 314.64
+            },
+            {
+              "paragraph": 58,
+              "time": 316.18
+            },
+            {
+              "paragraph": 59,
+              "time": 317.16
+            },
+            {
+              "paragraph": 60,
+              "time": 318.62
+            },
+            {
+              "paragraph": 61,
+              "time": 320
+            },
+            {
+              "paragraph": 62,
+              "time": 326.26
+            },
+            {
+              "paragraph": 63,
+              "time": 329.32
+            },
+            {
+              "paragraph": 64,
+              "time": 333.74
+            },
+            {
+              "paragraph": 65,
+              "time": 335.52
+            },
+            {
+              "paragraph": 66,
+              "time": 340.18
+            },
+            {
+              "paragraph": 67,
+              "time": 356.26
+            },
+            {
+              "paragraph": 68,
+              "time": 359.48
+            },
+            {
+              "paragraph": 69,
+              "time": 361.74
+            },
+            {
+              "paragraph": 70,
+              "time": 366.72
+            },
+            {
+              "paragraph": 71,
+              "time": 379.06
+            },
+            {
+              "paragraph": 72,
+              "time": 380.84
+            },
+            {
+              "paragraph": 73,
+              "time": 387.74
             }
           ]
         }
