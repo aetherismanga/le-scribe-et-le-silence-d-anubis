@@ -611,10 +611,10 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   <div class="drawer-body"><div class="audio-controls">
     <div class="audio-main" style="display:none" hidden><button type="button" class="primary" id="audioPlay">▶ Lire depuis ici</button><button type="button" id="audioStop">■ Arrêter</button></div>
     <div class="audio-setting" style="border:1px solid var(--border);border-radius:10px;padding:12px">
-      <label for="chapterOneVoice">Essai du chapitre I — voix de synthèse</label>
-      <select id="chapterOneVoice"><option value="macron">Macron</option><option value="marine">Marine</option><option value="julia">Julia</option></select>
+      <label for="chapterOneVoice">Chapitre I · Narration de synthèse</label>
+      <select id="chapterOneVoice"><option value="gabriel">Gabriel</option><option value="nora">Nora</option><option value="camille">Camille</option></select>
       <audio id="chapterOneAudio" controls preload="none" style="width:100%;margin-top:10px" src="audio/macron.mp3"></audio>
-      <p class="audio-note">Chapitre I : L’Apprenti et le Registre. Chaque voix lit le chapitre entier.</p>
+      <p class="audio-note">Chapitre I : L’Apprenti et le Registre. Trois voix au choix pour ce chapitre uniquement. Changer de voix reprend au début du chapitre.</p>
     </div>
     <div hidden><div class="audio-setting"><label for="hdNarrator">Narrateur</label><select id="hdNarrator"><option value="upmc">♀ Jessica</option><option value="siwis">♀ Siwis</option><option value="tom">♂ Tom</option></select></div>
     <div class="audio-row"><button type="button" id="voiceTest">▶ Tester la voix</button></div>
@@ -1105,7 +1105,33 @@ body.immersive-fallback #fsPrevEdge{display:flex}
 (function(){const btn=document.getElementById('shareBookBtn');if(!btn)return;btn.addEventListener('click',async()=>{const data={title:'Le Scribe et le Silence d’Anubis — Tome II',text:'Découvre le roman interactif Le Scribe et le Silence d’Anubis — Tome II.',url:'https://le-scribe-et-le-silence-d-anubis.vercel.app/'};try{if(navigator.share){await navigator.share(data);return;}if(navigator.clipboard){await navigator.clipboard.writeText(data.url);btn.textContent='✓ Lien copié';setTimeout(()=>btn.textContent='↗ Partager',2200);return;}window.prompt('Copier le lien du roman',data.url);}catch(e){if(e.name!=='AbortError')window.prompt('Copier le lien du roman',data.url);}});})();
 </script>
 <script>
-document.getElementById('chapterOneVoice').addEventListener('change', function(){const a=document.getElementById('chapterOneAudio');a.pause();a.src='audio/'+this.value+'.mp3';a.load();});
+(function () {
+  const selector = document.getElementById('chapterOneVoice');
+  const player = document.getElementById('chapterOneAudio');
+  const tracks = new Map([
+    ['gabriel', 'audio/macron.mp3'],
+    ['nora', 'audio/marine.mp3'],
+    ['camille', 'audio/julia.mp3']
+  ]);
+  const preference = 'tmf-narrator-v1';
+  function select(id) {
+    if (!tracks.has(id)) return;
+    selector.value = id;
+    const source = tracks.get(id);
+    if (player.getAttribute('src') === source) return;
+    player.pause();
+    player.src = source;
+    player.load();
+  }
+  try { select(localStorage.getItem(preference)); } catch (_) {}
+  selector.addEventListener('change', () => {
+    const id = selector.value;
+    select(id);
+    if (tracks.has(id)) {
+      try { localStorage.setItem(preference, id); } catch (_) {}
+    }
+  });
+})();
 </script>
 </body>
 </html>
