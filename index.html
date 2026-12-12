@@ -626,7 +626,7 @@ body.immersive-fallback #fsPrevEdge{display:flex}
     <div id="legacyNarration" class="audio-setting" style="border:1px solid var(--border);border-radius:10px;padding:12px">
       <label for="chapterOneVoice">Chapitre I · Narration de synthèse</label>
       <select id="chapterOneVoice"><option value="gabriel">Gabriel</option><option value="nora">Nora</option><option value="camille">Camille</option></select>
-      <audio id="chapterOneAudio" controls preload="none" style="width:100%;margin-top:10px" src="audio/macron.mp3"></audio>
+      <audio id="chapterOneAudio" controls preload="none" style="width:100%;margin-top:10px" src="audio/ch-2-gabriel-secours.mp3"></audio>
       <p class="audio-note">Chapitre I : L’Apprenti et le Registre. Trois voix au choix pour ce chapitre uniquement. Changer de voix reprend au début du chapitre.</p>
     </div>
     <div hidden><div class="audio-setting"><label for="hdNarrator">Narrateur</label><select id="hdNarrator"><option value="upmc">♀ Jessica</option><option value="siwis">♀ Siwis</option><option value="tom">♂ Tom</option></select></div>
@@ -1130,9 +1130,9 @@ body.immersive-fallback #fsPrevEdge{display:flex}
   const selector = document.getElementById('chapterOneVoice');
   const player = document.getElementById('chapterOneAudio');
   const tracks = new Map([
-    ['gabriel', 'audio/macron.mp3'],
-    ['nora', 'audio/marine.mp3'],
-    ['camille', 'audio/julia.mp3']
+    ['gabriel', 'audio/ch-2-gabriel-secours.mp3'],
+    ['nora', 'audio/ch-2-nora-secours.mp3'],
+    ['camille', 'audio/ch-2-camille-secours.mp3']
   ]);
   const preference = 'tmf-narrator-v1';
   function select(id) {

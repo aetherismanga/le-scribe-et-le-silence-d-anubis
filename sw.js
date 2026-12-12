@@ -1,4 +1,4 @@
-const CACHE_NAME = 'le-scribe-tome2-v11-lecture';
+const CACHE_NAME = 'le-scribe-tome2-v12-narration';
 const CORE = [
   './',
   './index.html',
